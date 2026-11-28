@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28 10:16",
+ "updatedAt": "2026-11-29 08:30",
  "isSample": false,
  "source": "한국관광공사 TourAPI",
  "items": [
@@ -13788,7 +13788,7 @@
    "lat": 37.32296,
    "lon": 126.81722,
    "image": "https://tong.visitkorea.or.kr/cms/resource/96/3081396_image2_1.JPG",
-   "tel": "031-369-1694",
+   "tel": null,
    "modified": "2026-11-27",
    "setting": "indoor",
    "tags": [
@@ -24384,7 +24384,7 @@
    "lat": 37.46419,
    "lon": 127.081,
    "image": "https://tong.visitkorea.or.kr/cms/resource/20/3499820_image2_1.jpg",
-   "tel": "헌릉관리소 02-445-0347 서울시청 자연생태과 02-2133-2151",
+   "tel": null,
    "modified": "2026-11-27",
    "setting": "outdoor",
    "tags": [
