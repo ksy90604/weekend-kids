@@ -1,49 +1,8 @@
 {
- "updatedAt": "2026-11-29 08:30",
+ "updatedAt": "2026-11-30 08:52",
  "isSample": false,
  "source": "한국관광공사 TourAPI",
  "items": [
-  {
-   "id": "2987791",
-   "contentTypeId": "15",
-   "name": "2026 DMZ OPEN Festival",
-   "area": "경기도 파주시",
-   "lat": 37.89201,
-   "lon": 126.74475,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/23/4116823_image2_1.jpg",
-   "tel": "02-6288-9245",
-   "modified": "2026-10-13",
-   "period": {
-    "start": "2026-10-12",
-    "end": "2026-11-29"
-   },
-   "setting": "outdoor",
-   "tags": [
-    "nature"
-   ],
-   "emoji": "🌳",
-   "ages": [
-    "baby",
-    "kid",
-    "school"
-   ],
-   "price": {
-    "adult": 0,
-    "child": 0
-   },
-   "parking": null,
-   "parkingText": null,
-   "closedDays": [],
-   "closedDates": [],
-   "months": null,
-   "restText": null,
-   "seasonText": null,
-   "hours": "10:00~18:00",
-   "babyCarriage": null,
-   "homepage": "https://www.instagram.com/dmzopen_official/",
-   "tip": "DMZ OPEN Festival은 비무장지대(DMZ)가 지닌 평화·생태·역사적 가치를 예술, 학술 등 다양한 방식으로 경험할 수 있도록 구성한 경기도의 대표 복합 문화 행사이다. 단순히 DMZ를 분…",
-   "detailFetched": "2026-10-15"
-  },
   {
    "id": "4108260",
    "contentTypeId": "15",
@@ -122,45 +81,6 @@
    "homepage": null,
    "tip": "2026 국립극장 쏙쏙들이 페스티벌은 국립극장 무대예술지원센터에서 진행하는 축제 프로그램이다. 본 행사는 시민들이 일상 속에서 공연예술을 쉽게 접할 수 있도록 기획된 행사이다. 해당 페스티벌은 매월…",
    "detailFetched": "2026-11-18"
-  },
-  {
-   "id": "3492276",
-   "contentTypeId": "15",
-   "name": "2026 문화가 있는 날",
-   "area": "인천광역시 제물포구",
-   "lat": 37.47633,
-   "lon": 126.63262,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/82/4055582_image2_1.png",
-   "tel": "032-575-2526, 070-5001-0265",
-   "modified": "2026-06-30",
-   "period": {
-    "start": "2026-04-01",
-    "end": "2026-11-29"
-   },
-   "setting": "outdoor",
-   "tags": [],
-   "emoji": "📍",
-   "ages": [
-    "baby",
-    "kid",
-    "school"
-   ],
-   "price": {
-    "adult": 0,
-    "child": 0
-   },
-   "parking": null,
-   "parkingText": null,
-   "closedDays": [],
-   "closedDates": [],
-   "months": null,
-   "restText": null,
-   "seasonText": null,
-   "hours": "15:00~19:30",
-   "babyCarriage": null,
-   "homepage": null,
-   "tip": "청춘마이크 수도·강원권은 다양한 관객의 취향을 추적하며 방방곡곡을 누빈다. 문화가 있는 날 청년·실버 공연팀이 만들어내는 특별한 거리공연이 수도·강원권 전역을 무대로 펼쳐진다. 지금 이 순간 무대에…",
-   "detailFetched": "2026-10-09"
   },
   {
    "id": "2720203",
@@ -13935,47 +13855,6 @@
    "detailFetched": "2026-11-12"
   },
   {
-   "id": "293030",
-   "contentTypeId": "15",
-   "name": "안성 남사당바우덕이 풍물단 상설 공연 ‘곰뱅이텄다’",
-   "area": "경기도 안성시",
-   "lat": 37.03177,
-   "lon": 127.31013,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/32/4039532_image2_1.jpg",
-   "tel": "031-678-2518",
-   "modified": "2026-04-07",
-   "period": {
-    "start": "2026-04-04",
-    "end": "2026-11-29"
-   },
-   "setting": "outdoor",
-   "tags": [
-    "play"
-   ],
-   "emoji": "🎠",
-   "ages": [
-    "baby",
-    "kid",
-    "school"
-   ],
-   "price": {
-    "adult": 12000,
-    "child": 3000
-   },
-   "parking": null,
-   "parkingText": null,
-   "closedDays": [],
-   "closedDates": [],
-   "months": null,
-   "restText": null,
-   "seasonText": null,
-   "hours": "매주 토, 일 14:00",
-   "babyCarriage": null,
-   "homepage": null,
-   "tip": "안성 남사당바우덕이 풍물단 상설공연은 2003년부터 진행한 안성시의 대표 문화콘텐츠이다. 안성시를 대표하는 안성시립 남사당 바우덕이 풍물단의 2026년 상설공연 '곰뱅이텄다'는 '장터의 신명, 경복…",
-   "detailFetched": "2026-10-09"
-  },
-  {
    "id": "130440",
    "contentTypeId": "14",
    "name": "안성맞춤박물관",
@@ -22392,48 +22271,6 @@
    "homepage": "http://artvalley.pocheon.go.kr/star",
    "tip": "포천아트밸리 천문과학관은 포천문화관광재단에서 운영하는 과학문화시설로 천문 및 과학의 대중화와 교육 활성화를 목적으로 설립되었다. 전시·교육·관측·체험 기능을 통합한 복합형 과학관으로서 지역 사회의 …",
    "detailFetched": "2026-11-25"
-  },
-  {
-   "id": "3545306",
-   "contentTypeId": "15",
-   "name": "포천펫스타",
-   "area": "경기도 포천시",
-   "lat": 37.92345,
-   "lon": 127.2365,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/07/4133507_image2_1.jpg",
-   "tel": "0502-1949-0514",
-   "modified": "2026-11-27",
-   "period": {
-    "start": "2026-11-29",
-    "end": "2026-11-29"
-   },
-   "setting": "outdoor",
-   "tags": [
-    "craft",
-    "foliage",
-    "animals",
-    "nature",
-    "play"
-   ],
-   "emoji": "🍁",
-   "ages": [
-    "baby",
-    "kid",
-    "school"
-   ],
-   "price": null,
-   "parking": null,
-   "parkingText": null,
-   "closedDays": [],
-   "closedDates": [],
-   "months": null,
-   "restText": null,
-   "seasonText": null,
-   "hours": "10:00~18:00",
-   "babyCarriage": null,
-   "homepage": "https://p-petstar.imweb.me/",
-   "tip": "2026 포천 펫스타 in 아트밸리는 반려가족과 시민이 함께 즐기고 소통하는 참여형 반려동물 문화축제이다. 아름다운 자연경관과 예술이 어우러진 포천아트밸리를 배경으로 반려견과 함께 도전하는 '멍파서…",
-   "detailFetched": "2026-11-28"
   },
   {
    "id": "1553067",
