@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30 08:52",
+ "updatedAt": "2026-12-01 17:26",
  "isSample": false,
  "source": "한국관광공사 TourAPI",
  "items": [
@@ -240,48 +240,6 @@
    "homepage": null,
    "tip": "하루에도 수억 장의 이미지가 액정 화면 위에서 쉽게 태어나고 손가락 한 번에 가볍게 소멸하는 시대. 디지털 기술과 인공지능의 범람 속에서 누구나 순간을 쉽게 포착하고 복제할 수 있게 됐다. 가벼운 …",
    "detailFetched": "2026-11-17"
-  },
-  {
-   "id": "3113265",
-   "contentTypeId": "15",
-   "name": "APAP 작품투어 (안양공공예술프로젝트)",
-   "area": "경기도 안양시",
-   "lat": 37.41945,
-   "lon": 126.92562,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/69/4054469_image2_1.jpg",
-   "tel": "031-687-0548",
-   "modified": "2026-03-31",
-   "period": {
-    "start": "2026-03-10",
-    "end": "2026-11-30"
-   },
-   "setting": "outdoor",
-   "tags": [
-    "foliage",
-    "museum",
-    "nature"
-   ],
-   "emoji": "🍁",
-   "ages": [
-    "kid",
-    "school"
-   ],
-   "price": {
-    "adult": 3000,
-    "child": 3000
-   },
-   "parking": null,
-   "parkingText": null,
-   "closedDays": [],
-   "closedDates": [],
-   "months": null,
-   "restText": null,
-   "seasonText": null,
-   "hours": "화요일~일요일 10:30 / 14:00매주 월요일 휴무",
-   "babyCarriage": null,
-   "homepage": null,
-   "tip": "안양시는 2005년부터 안양공공예술프로젝트(Anyang Public Art Project, 이하 APAP)를 통해 도시의 아름다운 숲과 하천, 일상생활 공간, 도로변 등에 공공예술작품을 설치하여 도…",
-   "detailFetched": "2026-10-09"
   },
   {
    "id": "735013",
@@ -7707,6 +7665,44 @@
    "homepage": null,
    "tip": "서울 중구 충무로 위치한 묵정어린이공원은 1992년 개장해 2007년 개보수를 거쳐 인근 도시민들에게 휴식처를 제공하고 있다. 이 공원은 넓은 녹지 공간과 함께 다양한 놀이시설이 갖춰져 있어 아이들…",
    "detailFetched": "2026-10-20"
+  },
+  {
+   "id": "4076709",
+   "contentTypeId": "15",
+   "name": "문구전 2026 겨울",
+   "area": "경기도 고양시",
+   "lat": 37.6647,
+   "lon": 126.74206,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/57/4180757_image2_1.jpg",
+   "tel": "02-6010-9536",
+   "modified": "2026-11-30",
+   "period": {
+    "start": "2026-12-19",
+    "end": "2026-12-20"
+   },
+   "setting": "outdoor",
+   "tags": [
+    "play"
+   ],
+   "emoji": "🎠",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": null,
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": null,
+   "seasonText": null,
+   "hours": "12:00~17:00",
+   "babyCarriage": null,
+   "homepage": "https://comicw.co.kr/",
+   "tip": "문구전은 팬시·문구·일러스트 작품을 중심으로 한 창작 문화 행사로, 다양한 창작자와 브랜드, 그리고 관람객이 함께 교류하는 오프라인 행사이다. 주요 관람객은 문구 및 팬시 제품 소비에 관심이 높은 …",
+   "detailFetched": "2026-12-01"
   },
   {
    "id": "2598331",
@@ -17031,15 +17027,15 @@
    "detailFetched": "2026-11-12"
   },
   {
-   "id": "2733099",
-   "contentTypeId": "14",
+   "id": "4180917",
+   "contentTypeId": "12",
    "name": "원효대사 깨달음 체험관",
    "area": "경기도 평택시",
-   "lat": 37.0018,
-   "lon": 126.8222,
+   "lat": 37.00234,
+   "lon": 126.82167,
    "image": "https://tong.visitkorea.or.kr/cms/resource/88/3528188_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "031-682-3169",
+   "modified": "2026-11-30",
    "setting": "indoor",
    "tags": [
     "craft"
@@ -17050,12 +17046,9 @@
     "kid",
     "school"
    ],
-   "price": {
-    "adult": 0,
-    "child": 0
-   },
+   "price": null,
    "parking": null,
-   "parkingText": null,
+   "parkingText": "가능",
    "closedDays": [
     1
    ],
@@ -17066,10 +17059,10 @@
    "restText": "매주 월요일 / 1월 1일 / 설·추석 연휴",
    "seasonText": null,
    "hours": "10:00~17:00",
-   "babyCarriage": "없음",
+   "babyCarriage": null,
    "homepage": "http://www.wonhyomonk.co.kr",
    "tip": "경기도 평택에 위치한 수도사는 원효대사의 깨달음을 기리고자 원효대사 깨달음 체험관을 운영하고 있다. 삼국유사에 따르면 원효대사께서 의상대사와 당나라 유학길에 오르던 중 수도사 부근 토굴에서 해골을 …",
-   "detailFetched": "2026-11-12"
+   "detailFetched": "2026-12-01"
   },
   {
    "id": "3058015",
@@ -21117,6 +21110,42 @@
    "homepage": "http://www.spacec.co.kr/museum/museum1",
    "tip": "코리아나 화장박물관은 한국의 전통 화장문화를 소개하는 국내 유일 전문 박물관이다. 전통 화장문화를 보존하고 널리 알리고자 2003년 11월 개관 이후 꾸준한 전시와 연구활동을 하며 성장해 왔다. 박…",
    "detailFetched": "2026-11-12"
+  },
+  {
+   "id": "3352452",
+   "contentTypeId": "15",
+   "name": "코믹월드 WINTER 2026",
+   "area": "경기도 고양시",
+   "lat": 37.66893,
+   "lon": 126.7458,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image2_1.jpg",
+   "tel": "02-6010-9536",
+   "modified": "2026-11-30",
+   "period": {
+    "start": "2026-12-12",
+    "end": "2026-12-13"
+   },
+   "setting": "outdoor",
+   "tags": [],
+   "emoji": "📍",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": null,
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": null,
+   "seasonText": null,
+   "hours": "11:00~17:30",
+   "babyCarriage": null,
+   "homepage": null,
+   "tip": "대한민국 대표 동인 행사 코믹월드는 아마추어 만화가들이 직접 창작한 만화창작품을 전시 및 판매하는 이벤트이다. 개인 또는 동아리가 직접 만든 창작품(회지·팬시·일러스트 등)을 전시하거나 판매할 수 …",
+   "detailFetched": "2026-12-01"
   },
   {
    "id": "130284",
