@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01 17:26",
+ "updatedAt": "2026-12-03 00:02",
  "isSample": false,
  "source": "한국관광공사 TourAPI",
  "items": [
@@ -40,6 +40,48 @@
    "homepage": "https://hugrun.kr/",
    "tip": "아이들을 위해 멈추지 않고 달리는 기부 마라톤 '2026 허그런(HUG RUN)'이 오는 12월 5일 토요일 상암 월드컵공원 평화광장에서 개최된다. 허그런은 학대, 유기, 방임 등 위기 상황에 놓인…",
    "detailFetched": "2026-11-14"
+  },
+  {
+   "id": "2802077",
+   "contentTypeId": "15",
+   "name": "2026 과학영재교육 페스티벌",
+   "area": "서울특별시 강남구",
+   "lat": 37.50072,
+   "lon": 127.03074,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/16/4176716_image2_1.jpg",
+   "tel": "02-559-3887",
+   "modified": "2026-11-26",
+   "period": {
+    "start": "2026-12-23",
+    "end": "2026-12-23"
+   },
+   "setting": "outdoor",
+   "tags": [
+    "craft",
+    "science",
+    "museum"
+   ],
+   "emoji": "🔭",
+   "ages": [
+    "kid",
+    "school"
+   ],
+   "price": {
+    "adult": 0,
+    "child": 0
+   },
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": null,
+   "seasonText": null,
+   "hours": "10:00~17:00",
+   "babyCarriage": null,
+   "homepage": "https://sgf.kosac.re.kr/sgf2026",
+   "tip": "2026 과학영재교육 페스티벌이 12월 23일 과학기술컨벤션센터에서 개최된다. 어린이부터 청소년, 학부모까지 누구나 함께 즐길 수 있는 과학 체험부스를 비롯해 다양한 과학기술 분야를 만나볼 수 있는…",
+   "detailFetched": "2026-12-03"
   },
   {
    "id": "3488421",
@@ -198,6 +240,49 @@
    "homepage": null,
    "tip": "〈2026 인천공항 온-아트 페스티벌〉은 문화예술을 통해 전 세대가 소통하고, 다채롭고 활기찬 지역사회를 만들어가고자 기획된 인천국제공항공사의 특별한 문화교육 행사이다. '꿈을 향한 비행, 함께하는…",
    "detailFetched": "2026-11-21"
+  },
+  {
+   "id": "2630385",
+   "contentTypeId": "15",
+   "name": "2027 코리아그랜드세일",
+   "area": "서울특별시 중구",
+   "lat": 37.56341,
+   "lon": 126.98289,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/66/4113266_image2_1.jpg",
+   "tel": "1644-7855",
+   "modified": "2026-09-18",
+   "period": {
+    "start": "2026-12-23",
+    "end": "2027-02-13"
+   },
+   "setting": "outdoor",
+   "tags": [
+    "craft",
+    "animals",
+    "play"
+   ],
+   "emoji": "🐾",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": {
+    "adult": 0,
+    "child": 0
+   },
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": null,
+   "seasonText": null,
+   "hours": "11:00~20:00",
+   "babyCarriage": null,
+   "homepage": null,
+   "tip": "'코리아그랜드세일’은 쇼핑, 문화, 관광이 어우러진 외국인 대상 대한민국 대표 관광 축제로, 관광 비수기인 겨울철 방한 관광 활성화를 위해 개최된다. 항공·교통, 쇼핑, 숙박, 식·음료, 뷰티·건강…",
+   "detailFetched": "2026-12-03"
   },
   {
    "id": "4101384",
@@ -13704,8 +13789,8 @@
    "lat": 37.32296,
    "lon": 126.81722,
    "image": "https://tong.visitkorea.or.kr/cms/resource/96/3081396_image2_1.JPG",
-   "tel": null,
-   "modified": "2026-11-27",
+   "tel": "031-369-1694",
+   "modified": "2026-12-01",
    "setting": "indoor",
    "tags": [
     "animals",
@@ -13735,7 +13820,7 @@
    "babyCarriage": null,
    "homepage": "https://ansan.go.kr",
    "tip": "안산산업역사박물관은 대한민국 산업화에 지대한 영향을 끼쳤던 안산의 산업사와 변천사를 한눈에 살펴볼 수 있는 복합문화공간이다. 1만여 점의 산업 유물이 전시되어 있고 도시발전을 함께한 시민들의 이야기…",
-   "detailFetched": "2026-11-28"
+   "detailFetched": "2026-12-03"
   },
   {
    "id": "3035802",
@@ -17034,7 +17119,7 @@
    "lat": 37.00234,
    "lon": 126.82167,
    "image": "https://tong.visitkorea.or.kr/cms/resource/88/3528188_image2_1.jpg",
-   "tel": "031-682-3169",
+   "tel": null,
    "modified": "2026-11-30",
    "setting": "indoor",
    "tags": [
@@ -20805,6 +20890,45 @@
    "homepage": "http://www.letterpressmuseum.co.kr",
    "tip": "파주 출판도시 2단지, 파주 프리미엄 아울렛 옆에 출판도시 활판인쇄박물관 본관이 있으며, 출판도시 1단지 아시아정보문화센터 건물 2층에 활판인쇄박물관 체험학교가 있다. 활판인쇄박물관은 사람들이 책으…",
    "detailFetched": "2026-11-12"
+  },
+  {
+   "id": "4181939",
+   "contentTypeId": "15",
+   "name": "춤춤5：Together",
+   "area": "서울특별시 중구",
+   "lat": 37.55954,
+   "lon": 126.99474,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/40/4181940_image2_1.jpg",
+   "tel": "02-6406-6009",
+   "modified": "2026-12-01",
+   "period": {
+    "start": "2026-12-11",
+    "end": "2026-12-12"
+   },
+   "setting": "outdoor",
+   "tags": [],
+   "emoji": "📍",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": {
+    "adult": 50000,
+    "child": 50000
+   },
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": null,
+   "seasonText": null,
+   "hours": "- 12/11 19:30- 12/12 17:00",
+   "babyCarriage": null,
+   "homepage": null,
+   "tip": "“3代 앙상블, 「층위의 미학」과 「삼대풍류」로 시대를 잇다.” 서진주 선무용단 정기공연 〈춤춤5: Together〉가 2026년 12월 11일(금)부터 12월 12일(토)까지 서울남산국악당 크라운…",
+   "detailFetched": "2026-12-03"
   },
   {
    "id": "130707",
