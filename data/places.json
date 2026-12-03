@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03 00:02",
+ "updatedAt": "2026-12-04 04:26",
  "isSample": false,
  "source": "한국관광공사 TourAPI",
  "items": [
@@ -40,6 +40,48 @@
    "homepage": "https://hugrun.kr/",
    "tip": "아이들을 위해 멈추지 않고 달리는 기부 마라톤 '2026 허그런(HUG RUN)'이 오는 12월 5일 토요일 상암 월드컵공원 평화광장에서 개최된다. 허그런은 학대, 유기, 방임 등 위기 상황에 놓인…",
    "detailFetched": "2026-11-14"
+  },
+  {
+   "id": "4185167",
+   "contentTypeId": "15",
+   "name": "2026 경기도교육청미래과학교육원 해피온데이",
+   "area": "경기도 수원시",
+   "lat": 37.3088,
+   "lon": 127.00641,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/68/4185168_image2_1.jpg",
+   "tel": "032-561-7243",
+   "modified": "2026-12-03",
+   "period": {
+    "start": "2026-12-05",
+    "end": "2026-12-05"
+   },
+   "setting": "outdoor",
+   "tags": [
+    "craft",
+    "science",
+    "museum"
+   ],
+   "emoji": "🔭",
+   "ages": [
+    "kid",
+    "school"
+   ],
+   "price": {
+    "adult": 0,
+    "child": 0
+   },
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": null,
+   "seasonText": null,
+   "hours": "10:00~16:30",
+   "babyCarriage": null,
+   "homepage": null,
+   "tip": "경기도교육청미래과학교육원이 주관하는 2026 융합과학체험탐구나눔 해피온데이는 한 해를 마무리하는 12월, 경기도 관내 학생·학부모·교원 등 많은 사람들이 참여해 융합과학교육 프로그램을 체험하고 전국…",
+   "detailFetched": "2026-12-04"
   },
   {
    "id": "2802077",
@@ -162,6 +204,47 @@
    "homepage": null,
    "tip": "2026 서울거리공연 구석구석라이브는 서울 도심 주요 장소에서 진행되는 거리 공연으로 공개 모집으로 선발된 150팀의 아티스트들이 참여하여 오는 11월 말 까지 서울의 다양한 장소에서 운영 예정이다…",
    "detailFetched": "2026-10-09"
+  },
+  {
+   "id": "4185183",
+   "contentTypeId": "15",
+   "name": "2026 소공인 페스타",
+   "area": "서울특별시 강남구",
+   "lat": 37.49568,
+   "lon": 127.07191,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/84/4185184_image2_1.jpg",
+   "tel": "02-2231-3694",
+   "modified": "2026-12-03",
+   "period": {
+    "start": "2026-12-22",
+    "end": "2026-12-23"
+   },
+   "setting": "outdoor",
+   "tags": [
+    "craft"
+   ],
+   "emoji": "📍",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": {
+    "adult": 0,
+    "child": 0
+   },
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": null,
+   "seasonText": null,
+   "hours": "10:00~17:00",
+   "babyCarriage": null,
+   "homepage": "https://sogonginfesta.kr/",
+   "tip": "소공인은 제조업을 기반으로 숙련된 기술과 전문성을 바탕으로 다양한 제품을 직접 생산하는 제조 분야의 소규모 사업체이다. 2026 소공인 페스타는 이러한 소공인의 우수한 제품과 제조 기술을 대중에게 …",
+   "detailFetched": "2026-12-04"
   },
   {
    "id": "3107059",
@@ -1000,6 +1083,48 @@
    "homepage": null,
    "tip": "우리 겨레는 반만년이라는 유구한 세월 동안 외래문화를 수용하면서도 전통문화의 주체성과 독자성을 잘 지켜왔다. 그러나 오늘날 산업이 발달하고 생활양식이 급변하면서 우리의 전통문화는 점차 퇴색되어만 가…",
    "detailFetched": "2026-10-17"
+  },
+  {
+   "id": "3439947",
+   "contentTypeId": "15",
+   "name": "강남아이즈 미디어 윈터페스타",
+   "area": "서울특별시 강남구",
+   "lat": 37.50886,
+   "lon": 127.06307,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image2_1.jpg",
+   "tel": "02-552-1281",
+   "modified": "2026-12-03",
+   "period": {
+    "start": "2026-12-03",
+    "end": "2026-12-27"
+   },
+   "setting": "outdoor",
+   "tags": [
+    "animals",
+    "play"
+   ],
+   "emoji": "🐾",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": {
+    "adult": 0,
+    "child": 0
+   },
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": null,
+   "seasonText": null,
+   "hours": "12:00~22:00",
+   "babyCarriage": null,
+   "homepage": "https://gangnameyes.com/event/festival",
+   "tip": "2026 강남아이즈 미디어 윈터페스타는 2026년 12월 3일부터 12월 27일까지 서울 삼성역 일대에서 개최되는 겨울 축제이다. 삼성역 광장을 중심으로 초대형 미디어아트 퍼포먼스와 문화공연, 시민…",
+   "detailFetched": "2026-12-04"
   },
   {
    "id": "3536896",
@@ -2080,8 +2205,8 @@
    "lat": 37.56989,
    "lon": 126.7363,
    "image": null,
-   "tel": null,
-   "modified": "2026-07-14",
+   "tel": "0507-1306-5804",
+   "modified": "2026-12-02",
    "setting": "outdoor",
    "tags": [
     "craft"
@@ -2098,13 +2223,13 @@
    "closedDays": [],
    "closedDates": [],
    "months": null,
-   "restText": "연중무휴",
+   "restText": "전화 문의",
    "seasonText": null,
-   "hours": "11:00~05:00",
+   "hours": "전화 문의",
    "babyCarriage": null,
    "homepage": "https://blog.naver.com/yongsic14",
    "tip": "고씨딸기체험농원은 인천 계양역 인근에 위치한 체험형 농장으로 서울역에서 약 30분 거리에 있어 접근성이 뛰어나며 인천국제공항과도 가까워 국내외 여행객이 방문하기 좋다. 신선한 딸기를 직접 수확하는 …",
-   "detailFetched": "2026-10-09"
+   "detailFetched": "2026-12-04"
   },
   {
    "id": "3018653",
@@ -2268,6 +2393,41 @@
    "detailFetched": "2026-11-12"
   },
   {
+   "id": "4183385",
+   "contentTypeId": "28",
+   "name": "곤지암렌탈샵 아이원",
+   "area": "경기도 광주시",
+   "lat": 37.34058,
+   "lon": 127.32947,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/93/4183393_image2_1.jpg",
+   "tel": "031-762-1164",
+   "modified": "2026-12-02",
+   "setting": "outdoor",
+   "tags": [
+    "snow",
+    "animals"
+   ],
+   "emoji": "🛷",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": null,
+   "parking": 0,
+   "parkingText": "무료",
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": "연중무휴",
+   "seasonText": null,
+   "hours": "07:00~02:00",
+   "babyCarriage": null,
+   "homepage": "https://blog.naver.com/ioneski",
+   "tip": "곤지암렌탈샵 아이원은 곤지암리조트 스키장 인근에 위치한 스키, 스노보드, 스키복, 보드복 대여 전문점이다. 매 시즌 새로운 스키,보드 장비와 다양한 디자인의 신상 스키복, 보드복을 합리적인 가격에 …",
+   "detailFetched": "2026-12-04"
+  },
+  {
    "id": "2867659",
    "contentTypeId": "12",
    "name": "곤지암반디숲",
@@ -2309,46 +2469,6 @@
    "homepage": "https://www.instagram.com/bandywoods_official",
    "tip": "경기 광주시 곤지암읍 신대리에 있는 숲 체험 문화공간이다. 산책로, 피크닉 타운과 캐빈, 물놀이장, 북카페가 있어 다양한 볼거리와 즐길 거리가 있다. 비양산(231.7m) 동편에 생태계가 잘 보존되…",
    "detailFetched": "2026-10-22"
-  },
-  {
-   "id": "129549",
-   "contentTypeId": "12",
-   "name": "곤충생태관",
-   "area": "경기도 구리시",
-   "lat": 37.5902,
-   "lon": 127.16056,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/89/3430689_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
-   "setting": "outdoor",
-   "tags": [
-    "craft",
-    "animals",
-    "nature"
-   ],
-   "emoji": "🐾",
-   "ages": [
-    "baby",
-    "kid",
-    "school"
-   ],
-   "price": null,
-   "parking": null,
-   "parkingText": "가능",
-   "closedDays": [
-    1
-   ],
-   "closedDates": [
-    "01-01"
-   ],
-   "months": null,
-   "restText": "매주 월요일 / 1월 1일 / 설·추석 당일 (단, 휴관일이 공휴일인 경우 다음날 휴관)",
-   "seasonText": null,
-   "hours": "10:00~17:00",
-   "babyCarriage": "없음",
-   "homepage": "https://www.guri.go.kr/eco",
-   "tip": "2001년에 개관한 경기도 구리시 수택동에 위치한 곤충생태관은 곤충을 관찰하며 체험할 기회를 제공하는 생태문화 공간이다. 이곳은 하수 처리장에서 수질 기준에 적합하도록 처리된 방류수를 조경수와 화장…",
-   "detailFetched": "2026-11-12"
   },
   {
    "id": "126513",
@@ -2720,6 +2840,42 @@
    "detailFetched": "2026-11-12"
   },
   {
+   "id": "4093087",
+   "contentTypeId": "12",
+   "name": "광명동굴VR체험관",
+   "area": "경기도 광명시",
+   "lat": 37.42469,
+   "lon": 126.86342,
+   "image": null,
+   "tel": null,
+   "modified": "2026-12-03",
+   "setting": "indoor",
+   "tags": [
+    "craft"
+   ],
+   "emoji": "📍",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": null,
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [
+    1
+   ],
+   "closedDates": [],
+   "months": null,
+   "restText": "매주 월요일",
+   "seasonText": null,
+   "hours": "이용시간 정보 없음",
+   "babyCarriage": null,
+   "homepage": null,
+   "tip": "광명동굴VR체험관은 광명동굴 야외에 마련된 가상현실 체험시설로, 광산의 역사와 광명의 관광자원을 실감 나는 콘텐츠로 체험할 수 있는 공간이다. 광명동굴 관람과 함께 즐길 수 있는 부대시설로 운영되며…",
+   "detailFetched": "2026-12-04"
+  },
+  {
    "id": "3011251",
    "contentTypeId": "28",
    "name": "광명안양천물놀이장",
@@ -2755,6 +2911,44 @@
    "homepage": null,
    "tip": "안양천 둔치 구일역아래에 위치하고 있으며 안양천에 조성된 물놀이장 중 가장 큰 규모(총면적 6,320㎡)를 자랑하는 물놀이장으로 총 3개(30·40·60㎝)의 다양한 수심의 풀장이 곳곳에 마련되어 …",
    "detailFetched": "2026-11-17"
+  },
+  {
+   "id": "4090283",
+   "contentTypeId": "28",
+   "name": "광명안양천물놀이장",
+   "area": "경기 광명시",
+   "lat": 37.4938,
+   "lon": 126.8697,
+   "image": null,
+   "tel": null,
+   "modified": "2026-12-03",
+   "setting": "outdoor",
+   "tags": [
+    "water",
+    "play"
+   ],
+   "emoji": "🏊",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": null,
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [
+    1,
+    2
+   ],
+   "closedDates": [],
+   "months": null,
+   "restText": "매주 월요일, 화요일, 비가 오는 날",
+   "seasonText": "매년 여름마다 한시적 운영",
+   "hours": "10:00~18:00",
+   "babyCarriage": null,
+   "homepage": null,
+   "tip": "광명안양천물놀이장은 안양천 둔치에 조성된 대규모 어린이 물놀이 시설로, 여름철 시민들이 가까운 도심에서 시원한 물놀이를 즐길 수 있는 대표적인 휴식 공간이다. 다양한 연령의 어린이가 안전하게 이용할…",
+   "detailFetched": "2026-12-04"
   },
   {
    "id": "2553960",
@@ -5059,16 +5253,18 @@
   {
    "id": "1603482",
    "contentTypeId": "12",
-   "name": "남산 야외식물원",
+   "name": "남산 한국숲정원",
    "area": "서울특별시 용산구",
    "lat": 37.5426,
    "lon": 126.9949,
    "image": "https://tong.visitkorea.or.kr/cms/resource/19/4062319_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "02-798-3771",
+   "modified": "2026-12-02",
    "setting": "outdoor",
    "tags": [
     "bloom",
+    "foliage",
+    "animals",
     "nature"
    ],
    "emoji": "🌷",
@@ -5088,8 +5284,8 @@
    "hours": "상시 개방",
    "babyCarriage": null,
    "homepage": null,
-   "tip": "남산 야외식물원은 남산제모습 가꾸기 사업에 의해 994년에 철거된 용산구 한남동 외인주택 터에 만들어진 곳으로 1997년 2월 18일에 개원되었다. 서울 남산에 위치한 자연 친화적인 공간으로, 다양…",
-   "detailFetched": "2026-11-12"
+   "tip": "남산 한국숲정원은 서울 남산의 옛 야외식물원 일대를 새단장한 정원이다. 이곳은 1994년 외인아파트가 철거된 터에 조성되어 1997년 야외식물원으로 문을 열었으며, 2026년 6월 27일 남산 한국…",
+   "detailFetched": "2026-12-04"
   },
   {
    "id": "2809535",
@@ -7077,6 +7273,41 @@
    "detailFetched": "2026-11-12"
   },
   {
+   "id": "4084087",
+   "contentTypeId": "14",
+   "name": "리틀베프키즈카페",
+   "area": "경기도 광명시",
+   "lat": 37.41967,
+   "lon": 126.88839,
+   "image": null,
+   "tel": null,
+   "modified": "2026-12-03",
+   "setting": "indoor",
+   "tags": [
+    "craft",
+    "play"
+   ],
+   "emoji": "🎠",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": null,
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": null,
+   "seasonText": null,
+   "hours": "이용시간 정보 없음",
+   "babyCarriage": null,
+   "homepage": null,
+   "tip": "리틀베프키즈카페는 광명시 일직동에 자리한 실내 키즈카페로, 다양한 놀이시설과 체험 공간을 갖춰 아이들이 마음껏 뛰어놀 수 있는 가족형 놀이공간이다. 광명역 인근에 위치해 접근성이 뛰어나며, 넓고 쾌…",
+   "detailFetched": "2026-12-04"
+  },
+  {
    "id": "3331253",
    "contentTypeId": "12",
    "name": "마곡안전체험관",
@@ -7158,8 +7389,8 @@
    "lat": 37.43162,
    "lon": 126.41698,
    "image": "https://tong.visitkorea.or.kr/cms/resource/00/3074700_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-06-30",
+   "tel": "032-746-3093",
+   "modified": "2026-12-02",
    "setting": "outdoor",
    "tags": [
     "craft",
@@ -7184,7 +7415,7 @@
    "babyCarriage": null,
    "homepage": null,
    "tip": "마시안갯벌체험장은 인천 영종도 마시안해변에 위치한 갯벌생태체험장으로, 마시안마을 어촌계에서 운영하고 있다. 수도권에서 접근성이 좋고 해양 생태계가 비교적 잘 보전되어 있어 많은 방문객이 찾는다. 넓…",
-   "detailFetched": "2026-10-09"
+   "detailFetched": "2026-12-04"
   },
   {
    "id": "2759986",
@@ -9729,6 +9960,75 @@
    "detailFetched": "2026-10-09"
   },
   {
+   "id": "4083962",
+   "contentTypeId": "14",
+   "name": "브레드이발소키즈카페 광명점",
+   "area": "경기도 광명시",
+   "lat": 37.4171,
+   "lon": 126.88095,
+   "image": null,
+   "tel": null,
+   "modified": "2026-12-03",
+   "setting": "indoor",
+   "tags": [
+    "craft",
+    "play"
+   ],
+   "emoji": "🎠",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": null,
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": "10:00 - 20:00",
+   "seasonText": null,
+   "hours": "이용시간 정보 없음",
+   "babyCarriage": null,
+   "homepage": null,
+   "tip": "브레드이발소키즈카페 광명점은 광명시 일직동 아브뉴프랑에 자리한 실내 키즈카페로, 인기 애니메이션 '브레드이발소'를 테마로 조성된 놀이공간이다. 광명역에서 도보로 이동하기 편리하며, 다양한 놀이시설과…",
+   "detailFetched": "2026-12-04"
+  },
+  {
+   "id": "4086616",
+   "contentTypeId": "14",
+   "name": "브루미즈 키즈카페 뉴코아아울렛 광명점",
+   "area": "경기도 광명시",
+   "lat": 37.46122,
+   "lon": 126.87989,
+   "image": null,
+   "tel": null,
+   "modified": "2026-12-03",
+   "setting": "indoor",
+   "tags": [
+    "play"
+   ],
+   "emoji": "🎠",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": null,
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": null,
+   "seasonText": null,
+   "hours": "이용시간 정보 없음",
+   "babyCarriage": null,
+   "homepage": null,
+   "tip": "브루미즈 키즈카페 뉴코아아울렛 광명점은 광명시 하안동 뉴코아아울렛 7층에 자리한 실내 키즈카페로, 다양한 놀이시설을 한곳에서 즐길 수 있는 가족형 놀이공간이다. 쇼핑과 식사를 함께 해결할 수 있는 …",
+   "detailFetched": "2026-12-04"
+  },
+  {
    "id": "2765498",
    "contentTypeId": "28",
    "name": "블랙아이스링크장",
@@ -10379,6 +10679,45 @@
    "homepage": "http://www.seoulcamp.co.kr",
    "tip": "과천 국립현대미술관에서 청계산 자락 안쪽에 위치한 서울대공원캠핑장은 서울에서 가까운 곳에 위치하고 있다. 청계산 계곡과 울창한 산림 등 과천의 천혜의 자연속에서 야영 및 취사, 피크닉, 레크리에이션…",
    "detailFetched": "2026-10-09"
+  },
+  {
+   "id": "3073454",
+   "contentTypeId": "15",
+   "name": "서울라이트 광화문",
+   "area": "서울특별시 종로구",
+   "lat": 37.57162,
+   "lon": 126.97679,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/13/4184213_image2_1.jpg",
+   "tel": "02-2133-1936",
+   "modified": "2026-12-02",
+   "period": {
+    "start": "2026-12-11",
+    "end": "2027-01-10"
+   },
+   "setting": "outdoor",
+   "tags": [],
+   "emoji": "📍",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": {
+    "adult": 0,
+    "child": 0
+   },
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": null,
+   "seasonText": null,
+   "hours": "18:00~23:00",
+   "babyCarriage": null,
+   "homepage": "https://seoullightgwanghwamun.com/",
+   "tip": "서울라이트 광화문은 서울특별시가 광화문광장 일대에서 개최하는 겨울 미디어아트 축제로, 2026년 5회째를 맞는다. 올해 주제는 '윤슬 : 시간의 수면(Yunseul : Shimmer of Time)…",
+   "detailFetched": "2026-12-04"
   },
   {
    "id": "126719",
@@ -11381,11 +11720,11 @@
    "contentTypeId": "12",
    "name": "선납숲공원",
    "area": "경기도 화성시",
-   "lat": 37.2117,
-   "lon": 127.1078,
+   "lat": 37.21144,
+   "lon": 127.10797,
    "image": "https://tong.visitkorea.or.kr/cms/resource/19/3538719_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "화성시 동부공원관리과 031-5189-6606",
+   "modified": "2026-12-02",
    "setting": "outdoor",
    "tags": [
     "craft",
@@ -11412,7 +11751,7 @@
    "babyCarriage": null,
    "homepage": null,
    "tip": "동탄 선납숲공원은 저수지였던 선납지를 호수공원으로 조성한 곳이다. 우암 송시열 선생을 기리는 우암정이 있고, 호수를 따라 이어진 산책로와 산에 오를 수 있는 등산로가 있어 호수와 산을 함께 즐길 수…",
-   "detailFetched": "2026-11-12"
+   "detailFetched": "2026-12-04"
   },
   {
    "id": "127851",
@@ -12350,8 +12689,8 @@
    "lat": 37.68114,
    "lon": 127.08995,
    "image": "https://tong.visitkorea.or.kr/cms/resource/09/3504909_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-03-11",
+   "tel": "02-931-3952",
+   "modified": "2026-12-02",
    "setting": "outdoor",
    "tags": [
     "craft",
@@ -12367,7 +12706,7 @@
    ],
    "price": null,
    "parking": null,
-   "parkingText": "가능 (숙박객 한정)",
+   "parkingText": "가능",
    "closedDays": [
     2
    ],
@@ -12379,7 +12718,7 @@
    "babyCarriage": null,
    "homepage": null,
    "tip": "서울시 최초로 조성된 자연휴양림 수락 휴는 노원구청에서 운영하며 울창한 수락산 자연의 품 속에서 숙박하여 온전한 힐링을 느껴볼 수 있는 치유와 휴식의 공간이다. '하늘', '햇살', '별빛'을 테마…",
-   "detailFetched": "2026-10-09"
+   "detailFetched": "2026-12-04"
   },
   {
    "id": "3351028",
@@ -13789,7 +14128,7 @@
    "lat": 37.32296,
    "lon": 126.81722,
    "image": "https://tong.visitkorea.or.kr/cms/resource/96/3081396_image2_1.JPG",
-   "tel": "031-369-1694",
+   "tel": null,
    "modified": "2026-12-01",
    "setting": "indoor",
    "tags": [
@@ -14205,6 +14544,46 @@
    "detailFetched": "2026-11-04"
   },
   {
+   "id": "4165892",
+   "contentTypeId": "12",
+   "name": "안양천생태이야기관",
+   "area": "경기도 안양시",
+   "lat": 37.41716,
+   "lon": 126.89596,
+   "image": null,
+   "tel": null,
+   "modified": "2026-12-03",
+   "setting": "outdoor",
+   "tags": [
+    "craft",
+    "bloom",
+    "animals",
+    "museum",
+    "nature",
+    "play"
+   ],
+   "emoji": "🌷",
+   "ages": [
+    "kid",
+    "school"
+   ],
+   "price": null,
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [
+    1
+   ],
+   "closedDates": [],
+   "months": null,
+   "restText": "매주 월요일",
+   "seasonText": null,
+   "hours": "이용시간 정보 없음",
+   "babyCarriage": null,
+   "homepage": null,
+   "tip": "안양천생태이야기관은 안양천의 자연생태와 하천환경을 주제로 전시와 체험 프로그램을 운영하는 안양시 만안구 석수동의 생태교육시설이다. 안양천의 사계절과 물의 흐름, 하천 복원 과정 등을 살펴볼 수 있으…",
+   "detailFetched": "2026-12-04"
+  },
+  {
    "id": "2733412",
    "contentTypeId": "12",
    "name": "안터생태공원",
@@ -14238,6 +14617,41 @@
    "homepage": "https://www.gm.go.kr/tour/gmNine/nine08.jsp",
    "tip": "안터생태공원은 환경부의 생태계 보전 협력금 사업으로 금개구리의 서식처를 보호하기 위해 복원된 도심 속의 내륙 습지이다. 생태적 수질정화시스템을 통해 점 비점오염원을 처리하여 수질환경을 개선하고 건강…",
    "detailFetched": "2026-10-10"
+  },
+  {
+   "id": "4091421",
+   "contentTypeId": "12",
+   "name": "안터생태공원",
+   "area": "경기도 광명시",
+   "lat": 37.45933,
+   "lon": 126.86982,
+   "image": null,
+   "tel": null,
+   "modified": "2026-12-03",
+   "setting": "outdoor",
+   "tags": [
+    "craft",
+    "nature"
+   ],
+   "emoji": "🌳",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": null,
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": "연중무휴",
+   "seasonText": null,
+   "hours": "이용시간 정보 없음",
+   "babyCarriage": null,
+   "homepage": null,
+   "tip": "안터생태공원은 광명시 하안동에 조성된 도심 속 내륙습지 생태공원으로, 환경부 법정보호종인 금개구리를 비롯해 다양한 동식물이 서식하는 생태 보전 공간이다. 약 2만㎡ 규모의 습지와 실개울, 자생초 화…",
+   "detailFetched": "2026-12-04"
   },
   {
    "id": "2736416",
@@ -15917,13 +16331,13 @@
   {
    "id": "2782688",
    "contentTypeId": "12",
-   "name": "와글아이",
+   "name": "와글아이 일산차움라이프센터점",
    "area": "경기도 고양시",
-   "lat": 37.65418,
-   "lon": 126.77575,
-   "image": "http://tong.visitkorea.or.kr/cms/resource/83/2782983_image2_1.jpg",
-   "tel": null,
-   "modified": "2025-01-10",
+   "lat": 37.65413,
+   "lon": 126.77574,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/83/2782983_image2_1.jpg",
+   "tel": "0507-1447-3950",
+   "modified": "2026-12-02",
    "setting": "outdoor",
    "tags": [
     "animals",
@@ -15936,18 +16350,18 @@
     "school"
    ],
    "price": null,
-   "parking": 0,
-   "parkingText": "가능 / 요금 (2시간 30분 무료)",
+   "parking": null,
+   "parkingText": "가능",
    "closedDays": [],
    "closedDates": [],
    "months": null,
    "restText": "연중무휴",
    "seasonText": null,
-   "hours": "10:00~21:00",
+   "hours": "10:00~20:00",
    "babyCarriage": "없음",
    "homepage": "https://www.idl.co.kr",
-   "tip": "와글아이는 경기 고양시 일산동구에 위치한 신개념 프리미엄 키즈 플레이라운지이다. 아이를 동반한 온 가족이 즐겁고 재미있는 경험을 할 수 있는 공간이다. 단순한 키즈 카페가 아닌 새로운 복합 문화 콘…",
-   "detailFetched": "2026-10-10"
+   "tip": "와와글아이 일산차움라이프센터점은 신개념 프리미엄 키즈 플레이라운지이다. 아이를 동반한 온 가족이 즐겁고 재미있는 경험을 할 수 있는 공간이다. 단순한 키즈 카페가 아닌 새로운 복합 문화 콘텐츠 공간…",
+   "detailFetched": "2026-12-04"
   },
   {
    "id": "2513112",
@@ -21559,6 +21973,41 @@
    "detailFetched": "2026-10-09"
   },
   {
+   "id": "4086276",
+   "contentTypeId": "14",
+   "name": "키즈베이파크",
+   "area": "경기도 광명시",
+   "lat": 37.44553,
+   "lon": 126.89396,
+   "image": null,
+   "tel": null,
+   "modified": "2026-12-03",
+   "setting": "indoor",
+   "tags": [
+    "craft",
+    "play"
+   ],
+   "emoji": "🎠",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": null,
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": null,
+   "seasonText": null,
+   "hours": "이용시간 정보 없음",
+   "babyCarriage": null,
+   "homepage": null,
+   "tip": "키즈베이파크는 광명시 소하동에 자리한 대형 키즈카페로, 약 800평 규모의 넓은 공간에서 다양한 놀이시설을 즐길 수 있는 실내 놀이공간이다. 영유아부터 초등학생까지 연령대에 맞는 놀이시설을 갖추고 …",
+   "detailFetched": "2026-12-04"
+  },
+  {
    "id": "753850",
    "contentTypeId": "12",
    "name": "키즈오토파크",
@@ -22389,6 +22838,48 @@
    "detailFetched": "2026-10-09"
   },
   {
+   "id": "2802702",
+   "contentTypeId": "15",
+   "name": "포천백운계곡 동장군축제",
+   "area": "경기도 포천시",
+   "lat": 38.07348,
+   "lon": 127.41204,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/21/3580521_image2_1.jpg",
+   "tel": "031-536-9917",
+   "modified": "2026-11-26",
+   "period": {
+    "start": "2026-12-24",
+    "end": "2027-02-09"
+   },
+   "setting": "mixed",
+   "tags": [
+    "craft",
+    "water",
+    "snow",
+    "nature",
+    "play"
+   ],
+   "emoji": "🏊",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": null,
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": null,
+   "seasonText": null,
+   "hours": "09:00~17:00",
+   "babyCarriage": null,
+   "homepage": "https://dongjangkun.com/index.php",
+   "tip": "서울에서 약 1시간 거리에 위치한 포천 백운계곡 동장군축제가 2026년 12월 24일부터 2027년 2월 9일까지 백운계곡 일원에서 개최된다. 겨울철 아름다운 자연경관을 배경으로 펼쳐지는 이번 축제…",
+   "detailFetched": "2026-12-04"
+  },
+  {
    "id": "2648106",
    "contentTypeId": "14",
    "name": "포천아트밸리 천문과학관",
@@ -22433,9 +22924,9 @@
    "lat": 38.03472,
    "lon": 127.10668,
    "image": "https://tong.visitkorea.or.kr/cms/resource/22/2566722_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-20",
-   "setting": "outdoor",
+   "tel": "- 0507-1349-5299",
+   "modified": "2026-12-03",
+   "setting": "mixed",
    "tags": [
     "craft"
    ],
@@ -22456,8 +22947,8 @@
    "hours": "- 매일 10:20~익일 06:00- 숙박시설 14:00~익일 11:00",
    "babyCarriage": "없음",
    "homepage": "http://www.purnevil.com",
-   "tip": "푸르내 마을은 동쪽에는 종현산, 북쪽에는 한탄강 상류 아우라지강이 굽이쳐 흐르고 벌판에는 청정지역의 농산물이 풍요롭게 자라고 있다. 푸르내 마을 주변에는 연천군 관광지인 제인폭포와 아름다운 선봉 바…",
-   "detailFetched": "2026-11-21"
+   "tip": "푸르내 마을은 동쪽에는 종현산, 북쪽에는 한탄강 상류 아우라지강이 굽이쳐 흐르고 벌판에는 청정지역의 농산물이 풍요롭게 자라고 있다. 푸르내 마을 주변에는 연천군 관광지인 재인폭포와 아름다운 선봉 바…",
+   "detailFetched": "2026-12-04"
   },
   {
    "id": "2675098",
@@ -22503,8 +22994,8 @@
    "lat": 37.3642,
    "lon": 127.16511,
    "image": "https://tong.visitkorea.or.kr/cms/resource/38/3527338_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-10-07",
+   "tel": "031-717-4538",
+   "modified": "2026-12-02",
    "setting": "indoor",
    "tags": [
     "museum"
@@ -22533,7 +23024,7 @@
    "babyCarriage": null,
    "homepage": "http://www.pulzip.com",
    "tip": "풀짚공예박물관은 풀과 짚을 이용해서 만든 민속 생활 도구와 공예품을 수집하고 연구·전시와 교육을 하는 박물관이다. 고대 농경 사회부터 생활 도구를 만들어 사용하던 초고(草藁) 공예 기능은 구전(입)…",
-   "detailFetched": "2026-10-09"
+   "detailFetched": "2026-12-04"
   },
   {
    "id": "1910439",
@@ -22837,6 +23328,46 @@
    "detailFetched": "2026-10-10"
   },
   {
+   "id": "4165865",
+   "contentTypeId": "12",
+   "name": "한강노을빛체험마을",
+   "area": "경기도 김포시",
+   "lat": 37.6939,
+   "lon": 126.64829,
+   "image": null,
+   "tel": null,
+   "modified": "2026-12-03",
+   "setting": "outdoor",
+   "tags": [
+    "feeding",
+    "craft",
+    "bloom",
+    "nature",
+    "play"
+   ],
+   "emoji": "🐑",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": null,
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [
+    1
+   ],
+   "closedDates": [],
+   "months": null,
+   "restText": "매주 월요일",
+   "seasonText": null,
+   "hours": "이용시간 정보 없음",
+   "babyCarriage": null,
+   "homepage": null,
+   "tip": "한강노을빛체험마을은 경기 김포시 하성면 봉성리에 있는 농촌체험휴양마을이다. 하동천 생태탐방로를 중심으로 여러 농장과 체험 공간이 운영되며, 농장별로 체험 내용과 운영 일정이 다르다. 하동농원에서는 …",
+   "detailFetched": "2026-12-04"
+  },
+  {
    "id": "3014000",
    "contentTypeId": "28",
    "name": "한강시민공원삼패지구물놀이장",
@@ -22872,6 +23403,50 @@
    "homepage": "https://www.nyj.go.kr/",
    "tip": "한강시민공원삼패지구물놀이장은 남양주 고산로에 위치한 무료 물놀이장으로 남양주에서 운영하는 야외 물놀이장 중에서 규모가 제일 크다. 한강시민공원은 강변을 따라 자전거 길과 산책로가 이어져 있으며 화려…",
    "detailFetched": "2026-10-09"
+  },
+  {
+   "id": "2828431",
+   "contentTypeId": "15",
+   "name": "한강페스티벌",
+   "area": "서울시 영등포구",
+   "lat": 37.52635,
+   "lon": 126.9336,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/96/4183996_image2_1.jpg",
+   "tel": "02-120",
+   "modified": "2026-12-02",
+   "period": {
+    "start": "2026-12-19",
+    "end": "2026-12-27"
+   },
+   "setting": "outdoor",
+   "tags": [
+    "craft",
+    "snow",
+    "bloom",
+    "animals"
+   ],
+   "emoji": "🛷",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": {
+    "adult": 0,
+    "child": 0
+   },
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": null,
+   "seasonText": null,
+   "hours": "프로그램별로 다름",
+   "babyCarriage": null,
+   "homepage": "https://www.seoul.go.kr/festa/hangang/y2026",
+   "tip": "한 해의 끝자락, 겨울 한강에는 지친 마음에는 포근한 위로를, 새로운 시작을 기다리는 마음에는 따뜻한 격려를 전하는 올해의 마지막 축제가 기다린다. 희망과 행복이 덩굴처럼 뻗어 나가는 당초문, 진흙…",
+   "detailFetched": "2026-12-04"
   },
   {
    "id": "433042",
@@ -23707,8 +24282,8 @@
    "lat": 37.56346,
    "lon": 127.31827,
    "image": "https://tong.visitkorea.or.kr/cms/resource/80/3085180_image2_1.JPG",
-   "tel": null,
-   "modified": "2026-04-22",
+   "tel": "010-6698-5442",
+   "modified": "2026-12-02",
    "setting": "outdoor",
    "tags": [
     "craft",
@@ -23735,7 +24310,7 @@
    "babyCarriage": null,
    "homepage": "https://www.instagram.com/hansarangs2",
    "tip": "한사랑딸기체험농장에서는 향긋하고 달콤한 딸기 따기 체험과 직접 만들어보는 수제 딸기잼 체험을 할 수 있다. 앞으로는 북한강이 흐르고 뒤로는 운길산이 자리 잡아 깨끗한 자연환경에서 친환경 유기농 딸기…",
-   "detailFetched": "2026-10-09"
+   "detailFetched": "2026-12-04"
   },
   {
    "id": "3013386",
