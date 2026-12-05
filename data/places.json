@@ -1,88 +1,8 @@
 {
- "updatedAt": "2026-12-05 09:47",
+ "updatedAt": "2026-12-06 08:55",
  "isSample": false,
  "source": "한국관광공사 TourAPI",
  "items": [
-  {
-   "id": "4108260",
-   "contentTypeId": "15",
-   "name": "2026 HUG RUN 허그런",
-   "area": "서울특별시 마포구",
-   "lat": 37.56591,
-   "lon": 126.89646,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/70/4109170_image2_1.jpg",
-   "tel": "02-332-3997",
-   "modified": "2026-09-10",
-   "period": {
-    "start": "2026-12-05",
-    "end": "2026-12-05"
-   },
-   "setting": "outdoor",
-   "tags": [
-    "nature"
-   ],
-   "emoji": "🌳",
-   "ages": [
-    "baby",
-    "kid",
-    "school"
-   ],
-   "price": null,
-   "parking": null,
-   "parkingText": null,
-   "closedDays": [],
-   "closedDates": [],
-   "months": null,
-   "restText": null,
-   "seasonText": null,
-   "hours": "07:00~11:00",
-   "babyCarriage": null,
-   "homepage": "https://hugrun.kr/",
-   "tip": "아이들을 위해 멈추지 않고 달리는 기부 마라톤 '2026 허그런(HUG RUN)'이 오는 12월 5일 토요일 상암 월드컵공원 평화광장에서 개최된다. 허그런은 학대, 유기, 방임 등 위기 상황에 놓인…",
-   "detailFetched": "2026-11-14"
-  },
-  {
-   "id": "4185167",
-   "contentTypeId": "15",
-   "name": "2026 경기도교육청미래과학교육원 해피온데이",
-   "area": "경기도 수원시",
-   "lat": 37.3088,
-   "lon": 127.00641,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/68/4185168_image2_1.jpg",
-   "tel": "032-561-7243",
-   "modified": "2026-12-03",
-   "period": {
-    "start": "2026-12-05",
-    "end": "2026-12-05"
-   },
-   "setting": "outdoor",
-   "tags": [
-    "craft",
-    "science",
-    "museum"
-   ],
-   "emoji": "🔭",
-   "ages": [
-    "kid",
-    "school"
-   ],
-   "price": {
-    "adult": 0,
-    "child": 0
-   },
-   "parking": null,
-   "parkingText": null,
-   "closedDays": [],
-   "closedDates": [],
-   "months": null,
-   "restText": null,
-   "seasonText": null,
-   "hours": "10:00~16:30",
-   "babyCarriage": null,
-   "homepage": null,
-   "tip": "경기도교육청미래과학교육원이 주관하는 2026 융합과학체험탐구나눔 해피온데이는 한 해를 마무리하는 12월, 경기도 관내 학생·학부모·교원 등 많은 사람들이 참여해 융합과학교육 프로그램을 체험하고 전국…",
-   "detailFetched": "2026-12-04"
-  },
   {
    "id": "2802077",
    "contentTypeId": "15",
@@ -284,45 +204,6 @@
    "homepage": "https://www.royalguard.kr",
    "tip": "숭례문을 지키는 '숭례문 파수의식' 은 월요일은 공식 휴무일이며, 월요일 제외 매일 10:00~15:40 운영된다. 파수(把守)란 도성(都城)을 수비하는 것으로 조선시대 중요한 군례의식의 하나이다.…",
    "detailFetched": "2026-10-10"
-  },
-  {
-   "id": "4144190",
-   "contentTypeId": "15",
-   "name": "2026 인천공항 온-아트 페스티벌",
-   "area": "인천광역시 영종구",
-   "lat": 37.44767,
-   "lon": 126.45217,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/92/4144192_image2_1.jpg",
-   "tel": "02-2138-0094",
-   "modified": "2026-11-20",
-   "period": {
-    "start": "2026-12-05",
-    "end": "2026-12-05"
-   },
-   "setting": "outdoor",
-   "tags": [],
-   "emoji": "📍",
-   "ages": [
-    "baby",
-    "kid",
-    "school"
-   ],
-   "price": {
-    "adult": 0,
-    "child": 0
-   },
-   "parking": null,
-   "parkingText": null,
-   "closedDays": [],
-   "closedDates": [],
-   "months": null,
-   "restText": null,
-   "seasonText": null,
-   "hours": "16:00~17:30",
-   "babyCarriage": null,
-   "homepage": null,
-   "tip": "〈2026 인천공항 온-아트 페스티벌〉은 문화예술을 통해 전 세대가 소통하고, 다채롭고 활기찬 지역사회를 만들어가고자 기획된 인천국제공항공사의 특별한 문화교육 행사이다. '꿈을 향한 비행, 함께하는…",
-   "detailFetched": "2026-11-21"
   },
   {
    "id": "2630385",
@@ -5727,7 +5608,7 @@
    "lat": 37.88987,
    "lon": 127.13712,
    "image": "https://tong.visitkorea.or.kr/cms/resource/28/3549328_image2_1.JPG",
-   "tel": "0507-1364-5572",
+   "tel": null,
    "modified": "2026-12-04",
    "setting": "mixed",
    "tags": [
@@ -10106,7 +9987,7 @@
    "lat": 37.38441,
    "lon": 127.01311,
    "image": null,
-   "tel": "0507-1352-1026",
+   "tel": null,
    "modified": "2026-12-04",
    "setting": "outdoor",
    "tags": [
@@ -11767,7 +11648,7 @@
    "lat": 37.22051,
    "lon": 126.62988,
    "image": null,
-   "tel": "032-886-6133",
+   "tel": null,
    "modified": "2026-12-04",
    "setting": "outdoor",
    "tags": [
@@ -11911,7 +11792,7 @@
    "lat": 37.55686,
    "lon": 127.50936,
    "image": "https://tong.visitkorea.or.kr/cms/resource/21/3507021_image2_1.jpg",
-   "tel": "031-772-5955",
+   "tel": null,
    "modified": "2026-12-04",
    "setting": "outdoor",
    "tags": [
@@ -12612,7 +12493,7 @@
    "lat": 37.10888,
    "lon": 127.05917,
    "image": "https://tong.visitkorea.or.kr/cms/resource/83/3559083_image2_1.jpg",
-   "tel": "0507-1343-3550",
+   "tel": null,
    "modified": "2026-12-04",
    "setting": "outdoor",
    "tags": [
@@ -14740,7 +14621,7 @@
    "lat": 37.21441,
    "lon": 127.08175,
    "image": "https://tong.visitkorea.or.kr/cms/resource/50/4092750_image2_1.jpg",
-   "tel": "031-338-6169",
+   "tel": null,
    "modified": "2026-12-04",
    "setting": "mixed",
    "tags": [
@@ -17539,7 +17420,7 @@
    "lat": 37.66455,
    "lon": 126.75453,
    "image": "https://tong.visitkorea.or.kr/cms/resource/78/3491778_image2_1.jpg",
-   "tel": "1566-2232",
+   "tel": null,
    "modified": "2026-12-04",
    "setting": "mixed",
    "tags": [
@@ -19626,7 +19507,7 @@
    "lat": 37.59657,
    "lon": 127.35446,
    "image": "https://tong.visitkorea.or.kr/cms/resource/67/3382967_image2_1.jpg",
-   "tel": "031-771-8577",
+   "tel": null,
    "modified": "2026-12-04",
    "setting": "indoor",
    "tags": [
@@ -20782,7 +20663,7 @@
    "lat": 37.85539,
    "lon": 127.12046,
    "image": "https://tong.visitkorea.or.kr/cms/resource/80/3495180_image2_1.jpg",
-   "tel": "031-540-6210",
+   "tel": null,
    "modified": "2026-12-04",
    "setting": "outdoor",
    "tags": [
@@ -21131,7 +21012,7 @@
    "lat": 37.71309,
    "lon": 127.40546,
    "image": "https://tong.visitkorea.or.kr/cms/resource/70/3077270_image2_1.jpg",
-   "tel": "청평자연휴양림 031-584-0528",
+   "tel": null,
    "modified": "2026-12-04",
    "setting": "outdoor",
    "tags": [
@@ -22886,7 +22767,7 @@
    "lat": 37.01262,
    "lon": 126.98354,
    "image": "https://tong.visitkorea.or.kr/cms/resource/59/3514159_image2_1.jpg",
-   "tel": "031-8024-4566",
+   "tel": null,
    "modified": "2026-12-04",
    "setting": "outdoor",
    "tags": [
