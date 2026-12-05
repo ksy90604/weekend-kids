@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04 04:26",
+ "updatedAt": "2026-12-05 09:47",
  "isSample": false,
  "source": "한국관광공사 TourAPI",
  "items": [
@@ -92,7 +92,7 @@
    "lon": 127.03074,
    "image": "https://tong.visitkorea.or.kr/cms/resource/16/4176716_image2_1.jpg",
    "tel": "02-559-3887",
-   "modified": "2026-11-26",
+   "modified": "2026-12-04",
    "period": {
     "start": "2026-12-23",
     "end": "2026-12-23"
@@ -119,11 +119,11 @@
    "months": null,
    "restText": null,
    "seasonText": null,
-   "hours": "10:00~17:00",
+   "hours": "10:00~18:00",
    "babyCarriage": null,
    "homepage": "https://sgf.kosac.re.kr/sgf2026",
    "tip": "2026 과학영재교육 페스티벌이 12월 23일 과학기술컨벤션센터에서 개최된다. 어린이부터 청소년, 학부모까지 누구나 함께 즐길 수 있는 과학 체험부스를 비롯해 다양한 과학기술 분야를 만나볼 수 있는…",
-   "detailFetched": "2026-12-03"
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "3488421",
@@ -132,9 +132,9 @@
    "area": "경기도 파주시",
    "lat": 37.78328,
    "lon": 126.69469,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/22/4140222_image2_1.jpg",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/04/4185404_image2_1.jpg",
    "tel": "031-870-9110",
-   "modified": "2026-11-17",
+   "modified": "2026-12-04",
    "period": {
     "start": "2026-03-14",
     "end": "2026-12-26"
@@ -164,7 +164,7 @@
    "babyCarriage": null,
    "homepage": null,
    "tip": "2026 국립극장 쏙쏙들이 페스티벌은 국립극장 무대예술지원센터에서 진행하는 축제 프로그램이다. 본 행사는 시민들이 일상 속에서 공연예술을 쉽게 접할 수 있도록 기획된 행사이다. 해당 페스티벌은 매월…",
-   "detailFetched": "2026-11-18"
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "2720203",
@@ -1093,7 +1093,7 @@
    "lon": 127.06307,
    "image": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image2_1.jpg",
    "tel": "02-552-1281",
-   "modified": "2026-12-03",
+   "modified": "2026-12-04",
    "period": {
     "start": "2026-12-03",
     "end": "2026-12-27"
@@ -1124,7 +1124,7 @@
    "babyCarriage": null,
    "homepage": "https://gangnameyes.com/event/festival",
    "tip": "2026 강남아이즈 미디어 윈터페스타는 2026년 12월 3일부터 12월 27일까지 서울 삼성역 일대에서 개최되는 겨울 축제이다. 삼성역 광장을 중심으로 초대형 미디어아트 퍼포먼스와 문화공연, 시민…",
-   "detailFetched": "2026-12-04"
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "3536896",
@@ -2205,7 +2205,7 @@
    "lat": 37.56989,
    "lon": 126.7363,
    "image": null,
-   "tel": "0507-1306-5804",
+   "tel": null,
    "modified": "2026-12-02",
    "setting": "outdoor",
    "tags": [
@@ -2230,6 +2230,42 @@
    "homepage": "https://blog.naver.com/yongsic14",
    "tip": "고씨딸기체험농원은 인천 계양역 인근에 위치한 체험형 농장으로 서울역에서 약 30분 거리에 있어 접근성이 뛰어나며 인천국제공항과도 가까워 국내외 여행객이 방문하기 좋다. 신선한 딸기를 직접 수확하는 …",
    "detailFetched": "2026-12-04"
+  },
+  {
+   "id": "4158675",
+   "contentTypeId": "12",
+   "name": "고양가와지볍씨박물관",
+   "area": "경기도 고양시",
+   "lat": 37.64978,
+   "lon": 126.87009,
+   "image": null,
+   "tel": null,
+   "modified": "2026-12-04",
+   "setting": "indoor",
+   "tags": [
+    "craft",
+    "museum"
+   ],
+   "emoji": "🏛️",
+   "ages": [
+    "kid",
+    "school"
+   ],
+   "price": null,
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [
+    0
+   ],
+   "closedDates": [],
+   "months": null,
+   "restText": "(운영시간)월~토 09:30~17:30, 매주 일요일",
+   "seasonText": null,
+   "hours": "이용시간 정보 없음",
+   "babyCarriage": null,
+   "homepage": "https://www.goyang.go.kr/agr/agr02/agr02_8.jsp",
+   "tip": "고양시 농업기술센터 안에 있는 박물관으로, 고양에서 발견된 약 5020년 전 볍씨와 농경문화를 주제로 한다. 이 볍씨는 한반도에서 처음 재배된 벼의 흔적이다. 전시관에서는 볍씨 전시와 함께 구석기,…",
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "3018653",
@@ -2400,7 +2436,7 @@
    "lat": 37.34058,
    "lon": 127.32947,
    "image": "https://tong.visitkorea.or.kr/cms/resource/93/4183393_image2_1.jpg",
-   "tel": "031-762-1164",
+   "tel": null,
    "modified": "2026-12-02",
    "setting": "outdoor",
    "tags": [
@@ -2876,43 +2912,6 @@
    "detailFetched": "2026-12-04"
   },
   {
-   "id": "3011251",
-   "contentTypeId": "28",
-   "name": "광명안양천물놀이장",
-   "area": "경기도 광명시",
-   "lat": 37.4938,
-   "lon": 126.8697,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/41/3000641_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-16",
-   "setting": "outdoor",
-   "tags": [
-    "water",
-    "play"
-   ],
-   "emoji": "🏊",
-   "ages": [
-    "baby",
-    "kid",
-    "school"
-   ],
-   "price": null,
-   "parking": null,
-   "parkingText": null,
-   "closedDays": [
-    2
-   ],
-   "closedDates": [],
-   "months": null,
-   "restText": "매주 월~화요일※ 폭우 시 임시 휴무",
-   "seasonText": "매년 여름마다 한시적 운영",
-   "hours": "10:00~18:00",
-   "babyCarriage": null,
-   "homepage": null,
-   "tip": "안양천 둔치 구일역아래에 위치하고 있으며 안양천에 조성된 물놀이장 중 가장 큰 규모(총면적 6,320㎡)를 자랑하는 물놀이장으로 총 3개(30·40·60㎝)의 다양한 수심의 풀장이 곳곳에 마련되어 …",
-   "detailFetched": "2026-11-17"
-  },
-  {
    "id": "4090283",
    "contentTypeId": "28",
    "name": "광명안양천물놀이장",
@@ -2949,6 +2948,43 @@
    "homepage": null,
    "tip": "광명안양천물놀이장은 안양천 둔치에 조성된 대규모 어린이 물놀이 시설로, 여름철 시민들이 가까운 도심에서 시원한 물놀이를 즐길 수 있는 대표적인 휴식 공간이다. 다양한 연령의 어린이가 안전하게 이용할…",
    "detailFetched": "2026-12-04"
+  },
+  {
+   "id": "3011251",
+   "contentTypeId": "28",
+   "name": "광명안양천물놀이장",
+   "area": "경기도 광명시",
+   "lat": 37.4938,
+   "lon": 126.8697,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/41/3000641_image2_1.jpg",
+   "tel": null,
+   "modified": "2026-11-16",
+   "setting": "outdoor",
+   "tags": [
+    "water",
+    "play"
+   ],
+   "emoji": "🏊",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": null,
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [
+    2
+   ],
+   "closedDates": [],
+   "months": null,
+   "restText": "매주 월~화요일※ 폭우 시 임시 휴무",
+   "seasonText": "매년 여름마다 한시적 운영",
+   "hours": "10:00~18:00",
+   "babyCarriage": null,
+   "homepage": null,
+   "tip": "안양천 둔치 구일역아래에 위치하고 있으며 안양천에 조성된 물놀이장 중 가장 큰 규모(총면적 6,320㎡)를 자랑하는 물놀이장으로 총 3개(30·40·60㎝)의 다양한 수심의 풀장이 곳곳에 마련되어 …",
+   "detailFetched": "2026-11-17"
   },
   {
    "id": "2553960",
@@ -5258,7 +5294,7 @@
    "lat": 37.5426,
    "lon": 126.9949,
    "image": "https://tong.visitkorea.or.kr/cms/resource/19/4062319_image2_1.jpg",
-   "tel": "02-798-3771",
+   "tel": null,
    "modified": "2026-12-02",
    "setting": "outdoor",
    "tags": [
@@ -5691,8 +5727,8 @@
    "lat": 37.88987,
    "lon": 127.13712,
    "image": "https://tong.visitkorea.or.kr/cms/resource/28/3549328_image2_1.JPG",
-   "tel": null,
-   "modified": "2026-11-20",
+   "tel": "0507-1364-5572",
+   "modified": "2026-12-04",
    "setting": "mixed",
    "tags": [
     "craft",
@@ -5721,7 +5757,7 @@
    "babyCarriage": null,
    "homepage": null,
    "tip": "동두천시의 대표적인 관광자원인 숲에서 즐길 수 있는 수도권 유일의 숲 테마파크이다. 왕방산 자락에 위치한 18만 ㎡의 산에 둘러싸여 자연친화적인 숲 놀이터이다. 산에서 부는 시원한 바람과 계곡물이 …",
-   "detailFetched": "2026-11-21"
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "2762852",
@@ -7389,7 +7425,7 @@
    "lat": 37.43162,
    "lon": 126.41698,
    "image": "https://tong.visitkorea.or.kr/cms/resource/00/3074700_image2_1.jpg",
-   "tel": "032-746-3093",
+   "tel": null,
    "modified": "2026-12-02",
    "setting": "outdoor",
    "tags": [
@@ -10067,11 +10103,11 @@
    "contentTypeId": "12",
    "name": "뿌리깊은나무숲",
    "area": "경기도 의왕시",
-   "lat": 37.38446,
-   "lon": 127.01313,
+   "lat": 37.38441,
+   "lon": 127.01311,
    "image": null,
-   "tel": null,
-   "modified": "2025-03-20",
+   "tel": "0507-1352-1026",
+   "modified": "2026-12-04",
    "setting": "outdoor",
    "tags": [
     "feeding",
@@ -10101,7 +10137,7 @@
    "babyCarriage": "없음",
    "homepage": "https://blog.naver.com/anyebin",
    "tip": "뿌리깊은나무숲은 경기도 의왕시 학의동에 있는 어린이를 위한 자연학습장이다. 동물 먹이 주기, 어린이 미로공원, 계절별 수확 활동(감자, 고구마 캐기 등) 같은 체험 활동이 가능하다. 여름에는 미니풀…",
-   "detailFetched": "2026-10-10"
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "3012695",
@@ -10679,6 +10715,48 @@
    "homepage": "http://www.seoulcamp.co.kr",
    "tip": "과천 국립현대미술관에서 청계산 자락 안쪽에 위치한 서울대공원캠핑장은 서울에서 가까운 곳에 위치하고 있다. 청계산 계곡과 울창한 산림 등 과천의 천혜의 자연속에서 야영 및 취사, 피크닉, 레크리에이션…",
    "detailFetched": "2026-10-09"
+  },
+  {
+   "id": "2640874",
+   "contentTypeId": "15",
+   "name": "서울라이트 DDP 겨울",
+   "area": "서울특별시 중구",
+   "lat": 37.56804,
+   "lon": 127.01089,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/16/4185716_image2_1.png",
+   "tel": "02-2153-0000",
+   "modified": "2026-12-04",
+   "period": {
+    "start": "2026-12-17",
+    "end": "2026-12-31"
+   },
+   "setting": "outdoor",
+   "tags": [
+    "bloom",
+    "animals"
+   ],
+   "emoji": "🌷",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": {
+    "adult": 0,
+    "child": 0
+   },
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": null,
+   "seasonText": null,
+   "hours": "18:00~22:00",
+   "babyCarriage": null,
+   "homepage": "https://ddp.or.kr/",
+   "tip": "올 겨울, 222m의 DDP 외벽을 감싼 거대한 리본이 풀리며 흔한 연말의 풍경을 넘어선 새로운 빛이 쏟아진다. 대한민국을 대표하는 ‘K-아이콘’들이 가장 낯설고 압도적인 빛으로 다시 태어나는 순간…",
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "3073454",
@@ -11689,8 +11767,8 @@
    "lat": 37.22051,
    "lon": 126.62988,
    "image": null,
-   "tel": null,
-   "modified": "2026-11-20",
+   "tel": "032-886-6133",
+   "modified": "2026-12-04",
    "setting": "outdoor",
    "tags": [
     "craft"
@@ -11712,8 +11790,8 @@
    "hours": "09:00~17:00",
    "babyCarriage": "없음",
    "homepage": "https://cms.seantour.com/seongam/index.do",
-   "tip": "멀리서 보면 섬 같지 않고 큰 언덕처럼 보인다고 하여 부르기 시작한 대부도는 섬이다. 오이도와 대부도 방아머리를 잇는 총연장 12.676m의 국내 제일의 방조제인 시화방조제를 통해 안산시와 시흥시까…",
-   "detailFetched": "2026-11-21"
+   "tip": "멀리서 보면 섬 같지 않고 큰 언덕처럼 보인다고 하여 부르기 시작한 대부도는 섬이다. 오이도와 대부도 방아머리를 잇는 총연장 12,676m의 국내 제일의 방조제인 시화방조제를 통해 안산시와 시흥시까…",
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "2743349",
@@ -11723,7 +11801,7 @@
    "lat": 37.21144,
    "lon": 127.10797,
    "image": "https://tong.visitkorea.or.kr/cms/resource/19/3538719_image2_1.jpg",
-   "tel": "화성시 동부공원관리과 031-5189-6606",
+   "tel": null,
    "modified": "2026-12-02",
    "setting": "outdoor",
    "tags": [
@@ -11830,11 +11908,11 @@
    "contentTypeId": "12",
    "name": "설매재자연휴양림",
    "area": "경기도 양평군",
-   "lat": 37.55614,
-   "lon": 127.51255,
+   "lat": 37.55686,
+   "lon": 127.50936,
    "image": "https://tong.visitkorea.or.kr/cms/resource/21/3507021_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-05-22",
+   "tel": "031-772-5955",
+   "modified": "2026-12-04",
    "setting": "outdoor",
    "tags": [
     "craft",
@@ -11852,17 +11930,18 @@
    "parking": null,
    "parkingText": "가능",
    "closedDays": [
-    1
+    1,
+    2
    ],
    "closedDates": [],
    "months": null,
-   "restText": "매주 월요일",
+   "restText": "매주 월요일~화요일",
    "seasonText": null,
    "hours": "09:00~17:00",
    "babyCarriage": null,
    "homepage": "https://www.foresttrip.go.kr",
-   "tip": "설매재자연휴양림은 서울에서 1시간 이내 도착할 수 있는 수도권 휴양림이다. 1999년 6월 1일에 개장한 자연휴양림으로 총면적은 70㏊이다. 설매재란 휴양림 정문으로 들어오는 입구의 고개를 이르는 …",
-   "detailFetched": "2026-10-09"
+   "tip": "설매재자연휴양림은 1999년 6월 1일에 개장했다. 설매재란 휴양림 정문으로 들어오는 입구의 고개를 이르는 말로써 옛날에 눈이 많이 내린 겨울날 눈 속에서 매화가 피었다 하여 설매재라 부르게 되었다…",
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "523741",
@@ -12533,8 +12612,8 @@
    "lat": 37.10888,
    "lon": 127.05917,
    "image": "https://tong.visitkorea.or.kr/cms/resource/83/3559083_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-10-14",
+   "tel": "0507-1343-3550",
+   "modified": "2026-12-04",
    "setting": "outdoor",
    "tags": [
     "feeding",
@@ -12562,7 +12641,7 @@
    "babyCarriage": null,
    "homepage": "https://www.instagram.com/sopoong_zoo/",
    "tip": "평택시 진위면에 위치한 소풍동물원은 규모는 작지만 어린이들이 다양한 체험놀이를 할 수 있는 곳이다. 당일 캠핑과 동물체험을 한 번에 즐길 수 있다. 스릴 넘치는 깡통열차, 신나는 바이킹, 썰매장, …",
-   "detailFetched": "2026-10-15"
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "2758152",
@@ -12689,7 +12768,7 @@
    "lat": 37.68114,
    "lon": 127.08995,
    "image": "https://tong.visitkorea.or.kr/cms/resource/09/3504909_image2_1.jpg",
-   "tel": "02-931-3952",
+   "tel": null,
    "modified": "2026-12-02",
    "setting": "outdoor",
    "tags": [
@@ -14584,41 +14663,6 @@
    "detailFetched": "2026-12-04"
   },
   {
-   "id": "2733412",
-   "contentTypeId": "12",
-   "name": "안터생태공원",
-   "area": "경기도 광명시",
-   "lat": 37.45938,
-   "lon": 126.86984,
-   "image": "http://tong.visitkorea.or.kr/cms/resource/79/3527179_image2_1.jpg",
-   "tel": null,
-   "modified": "2025-09-04",
-   "setting": "outdoor",
-   "tags": [
-    "craft",
-    "nature"
-   ],
-   "emoji": "🌳",
-   "ages": [
-    "baby",
-    "kid",
-    "school"
-   ],
-   "price": null,
-   "parking": null,
-   "parkingText": "불가능",
-   "closedDays": [],
-   "closedDates": [],
-   "months": null,
-   "restText": "연중무휴",
-   "seasonText": null,
-   "hours": "상시 개방",
-   "babyCarriage": null,
-   "homepage": "https://www.gm.go.kr/tour/gmNine/nine08.jsp",
-   "tip": "안터생태공원은 환경부의 생태계 보전 협력금 사업으로 금개구리의 서식처를 보호하기 위해 복원된 도심 속의 내륙 습지이다. 생태적 수질정화시스템을 통해 점 비점오염원을 처리하여 수질환경을 개선하고 건강…",
-   "detailFetched": "2026-10-10"
-  },
-  {
    "id": "4091421",
    "contentTypeId": "12",
    "name": "안터생태공원",
@@ -14654,6 +14698,41 @@
    "detailFetched": "2026-12-04"
   },
   {
+   "id": "2733412",
+   "contentTypeId": "12",
+   "name": "안터생태공원",
+   "area": "경기도 광명시",
+   "lat": 37.45938,
+   "lon": 126.86984,
+   "image": "http://tong.visitkorea.or.kr/cms/resource/79/3527179_image2_1.jpg",
+   "tel": null,
+   "modified": "2025-09-04",
+   "setting": "outdoor",
+   "tags": [
+    "craft",
+    "nature"
+   ],
+   "emoji": "🌳",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": null,
+   "parking": null,
+   "parkingText": "불가능",
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": "연중무휴",
+   "seasonText": null,
+   "hours": "상시 개방",
+   "babyCarriage": null,
+   "homepage": "https://www.gm.go.kr/tour/gmNine/nine08.jsp",
+   "tip": "안터생태공원은 환경부의 생태계 보전 협력금 사업으로 금개구리의 서식처를 보호하기 위해 복원된 도심 속의 내륙 습지이다. 생태적 수질정화시스템을 통해 점 비점오염원을 처리하여 수질환경을 개선하고 건강…",
+   "detailFetched": "2026-10-10"
+  },
+  {
    "id": "2736416",
    "contentTypeId": "12",
    "name": "알콩달콩유아숲체험원",
@@ -14661,8 +14740,8 @@
    "lat": 37.21441,
    "lon": 127.08175,
    "image": "https://tong.visitkorea.or.kr/cms/resource/50/4092750_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-10-07",
+   "tel": "031-338-6169",
+   "modified": "2026-12-04",
    "setting": "mixed",
    "tags": [
     "craft",
@@ -14687,8 +14766,8 @@
    "hours": "프로그램별로 상이함",
    "babyCarriage": "없음",
    "homepage": null,
-   "tip": "석우동 큰재봉공원 습지원 내에 자리한 알콩달콩유아숲체험원은 실내에서 벗어나 자연에서 마음껏 뛰어놀자는 취지로 만든 유아 대상 체험공간이다. 콘재봉공원 내 1만 제곱미터 숲 속 공간에 어린이들이 체험…",
-   "detailFetched": "2026-10-09"
+   "tip": "석우동 큰재봉공원 습지원 내에 자리한 알콩달콩유아숲체험원은 실내에서 벗어나 자연에서 마음껏 뛰어놀자는 취지로 만든 유아 대상 체험공간이다. 큰재봉공원 내 10,000㎡ 숲 속 공간에 어린이들이 체험…",
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "130178",
@@ -15837,7 +15916,7 @@
    "lon": 126.61559,
    "image": "https://tong.visitkorea.or.kr/cms/resource/40/3004740_image2_1.jpg",
    "tel": null,
-   "modified": "2026-04-29",
+   "modified": "2026-12-04",
    "setting": "outdoor",
    "tags": [
     "feeding",
@@ -15865,8 +15944,8 @@
    "hours": "10:30~16:30",
    "babyCarriage": null,
    "homepage": null,
-   "tip": "김포시 서암리에는 예약제 운영하는 낙동 체험이 가능한 목장이 있다. 논이 보이는 시골길을 따라 가다보면 플레이존이 먼저 보이고 이곳에 주차를 한 뒤 안쪽으로 더 들어가면 연보람 목장이 나타난다. 행…",
-   "detailFetched": "2026-10-09"
+   "tip": "김포시 서암리에는 예약제 운영하는 낙농 체험이 가능한 목장이 있다. 논이 보이는 시골길을 따라 가다보면 플레이존이 먼저 보이고 이곳에 주차를 한 뒤 안쪽으로 더 들어가면 연보람목장이 나타난다. 행복…",
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "3544787",
@@ -16336,7 +16415,7 @@
    "lat": 37.65413,
    "lon": 126.77574,
    "image": "https://tong.visitkorea.or.kr/cms/resource/83/2782983_image2_1.jpg",
-   "tel": "0507-1447-3950",
+   "tel": null,
    "modified": "2026-12-02",
    "setting": "outdoor",
    "tags": [
@@ -17460,8 +17539,8 @@
    "lat": 37.66455,
    "lon": 126.75453,
    "image": "https://tong.visitkorea.or.kr/cms/resource/78/3491778_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "1566-2232",
+   "modified": "2026-12-04",
    "setting": "mixed",
    "tags": [
     "water",
@@ -17487,8 +17566,8 @@
    "hours": "10:00~17:00",
    "babyCarriage": "없음",
    "homepage": "https://onemount.co.kr/ko/",
-   "tip": "일산 서구 한류월드 및 킨텍스 지원 부지 내에 위치한 원마운트는 3개의 건물로 조성된 수도권 북서부 지역 규모의 복합 문화 공간이다. 원마운트는 지상 최고의 놀이터를 모토로 쇼핑몰, 스노우파크, 워…",
-   "detailFetched": "2026-11-12"
+   "tip": "원마운트는 고양시 일산서구에 있는 복합문화공간이다. 원마운트는 지상 최고의 놀이터를 모토로 쇼핑몰, 스노우파크, 워터파크, 멤버십 전용 럭셔리 스포츠 클럽 등의 문화 공간을 비롯하여, 각종 공연 및…",
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "2675029",
@@ -17754,6 +17833,44 @@
    "homepage": "https://www.hswf.or.kr/unicenter/180",
    "tip": "2008년 12월에 개관한 대규모 복합 문화 공간으로 화성시여성가족청소년재단에서 운영하고 있다. 지하 3층, 지상 4층 규모의 건물에 스포츠 시설과 문화 시설, 여성과 청소년 관련 시설, 공연 시설…",
    "detailFetched": "2026-11-26"
+  },
+  {
+   "id": "4160436",
+   "contentTypeId": "12",
+   "name": "유진민속박물관",
+   "area": "경기도 고양시",
+   "lat": 37.64585,
+   "lon": 126.86578,
+   "image": null,
+   "tel": null,
+   "modified": "2026-12-04",
+   "setting": "indoor",
+   "tags": [
+    "craft",
+    "bloom",
+    "museum"
+   ],
+   "emoji": "🌷",
+   "ages": [
+    "kid",
+    "school"
+   ],
+   "price": null,
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [
+    0,
+    1
+   ],
+   "closedDates": [],
+   "months": null,
+   "restText": "매주 일요일, 월요일",
+   "seasonText": null,
+   "hours": "이용시간 정보 없음",
+   "babyCarriage": null,
+   "homepage": "http://www.yujinnfm.com/",
+   "tip": "유진민속박물관은 고양시 덕양구에 있는 사립 박물관으로, 한국의 민속과 생활문화 유물을 전시하고 연구한다. 2009년에 문을 열었다. 상설전시실에서는 농업과 혼례, 일상 생활도구에 얽힌 유물을 통해 …",
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "3413066",
@@ -19504,13 +19621,13 @@
   {
    "id": "1179315",
    "contentTypeId": "14",
-   "name": "잔아문학박물관",
+   "name": "잔아박물관",
    "area": "경기도 양평군",
    "lat": 37.59657,
    "lon": 127.35446,
    "image": "https://tong.visitkorea.or.kr/cms/resource/67/3382967_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-07-28",
+   "tel": "031-771-8577",
+   "modified": "2026-12-04",
    "setting": "indoor",
    "tags": [
     "museum"
@@ -19537,8 +19654,8 @@
    "hours": "10:00~18:00",
    "babyCarriage": null,
    "homepage": "http://www.janamuseum.com",
-   "tip": "잔아박물관은 경기도 양평군 서종면 문호리에 위치한 우리나라 최초의 문학 전문 박물관으로, 소설가 김용만이 설립한 복합 문화공간이다. 국내외 문학 거장들의 삶과 작품을 소개하는 전시를 비롯해 초판본과…",
-   "detailFetched": "2026-10-09"
+   "tip": "잔아박물관은 경기도 양평군 서종면 문호리에 위치한 문학 전문 박물관으로, 소설가 김용만이 설립한 복합 문화공간이다. 국내외 문학 거장들의 삶과 작품을 소개하는 전시를 비롯해 초판본과 희귀본, 육필 …",
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "131318",
@@ -20665,8 +20782,8 @@
    "lat": 37.85539,
    "lon": 127.12046,
    "image": "https://tong.visitkorea.or.kr/cms/resource/80/3495180_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-03-11",
+   "tel": "031-540-6210",
+   "modified": "2026-12-04",
    "setting": "outdoor",
    "tags": [
     "foliage",
@@ -20695,7 +20812,7 @@
    "babyCarriage": "없음",
    "homepage": "https://www.foresttrip.go.kr",
    "tip": "천보산 자연휴양림은 포천시가 포천 시민들의 행복한 휴양을 위해 건립하였다. 2011년 11월 15일에 개장하여 처음 2개월 동안은 포천 시민들을 대상으로 추첨을 통해 무료로 시범 운영을 하였다. 이…",
-   "detailFetched": "2026-10-09"
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "2463869",
@@ -21014,12 +21131,12 @@
    "lat": 37.71309,
    "lon": 127.40546,
    "image": "https://tong.visitkorea.or.kr/cms/resource/70/3077270_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-10-28",
+   "tel": "청평자연휴양림 031-584-0528",
+   "modified": "2026-12-04",
    "setting": "outdoor",
    "tags": [
+    "craft",
     "foliage",
-    "animals",
     "nature"
    ],
    "emoji": "🍁",
@@ -21039,8 +21156,8 @@
    "hours": "09:00~19:00",
    "babyCarriage": null,
    "homepage": "https://www.foresttrip.go.kr/",
-   "tip": "경기도 가평군에 위치한 청평 자연휴양림은 깨끗한 약수를 마시며 여유롭게 산책도 할 수 있고 자연 속에서 호젓하고 여유로운 한때를 보내기에 좋은 곳이다. 소나무, 잣나무, 참나무 사이로 내다보이는 맑…",
-   "detailFetched": "2026-10-29"
+   "tip": "청평자연휴양림은 경기도 가평군 청평면 북한강로에 있는 산림휴양시설이다. 숲길을 걸으며 계절에 따라 달라지는 숲을 둘러볼 수 있다. 휴양림에는 경사와 단차를 줄인 데크형 무장애나눔길이 조성되어 있어 …",
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "2751296",
@@ -22769,8 +22886,8 @@
    "lat": 37.01262,
    "lon": 126.98354,
    "image": "https://tong.visitkorea.or.kr/cms/resource/59/3514159_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "031-8024-4566",
+   "modified": "2026-12-04",
    "setting": "outdoor",
    "tags": [
     "craft",
@@ -22799,8 +22916,8 @@
    "hours": "09:30~18:00",
    "babyCarriage": null,
    "homepage": "https://www.pyeongtaek.go.kr/agro-ecopark/",
-   "tip": "평택시농업생태원은 2018년 10월에 개장하여 114.654㎡ 면적에 농업·농촌 볼거리 외에 어린이 놀이터와 다양한 시설 및 꽃축제, 농촌문화체험, 농업교육, 텃밭 등 다양한 체험을 진행하며 사람들…",
-   "detailFetched": "2026-11-12"
+   "tip": "평택시농업생태원은 2018년 10월에 개장하여 114,654㎡ 면적에 농업·농촌 볼거리 외에 어린이 놀이터와 다양한 시설 및 꽃축제, 농촌문화체험, 농업교육, 텃밭 등 다양한 체험을 진행하며 사람들…",
+   "detailFetched": "2026-12-05"
   },
   {
    "id": "3011153",
@@ -22924,7 +23041,7 @@
    "lat": 38.03472,
    "lon": 127.10668,
    "image": "https://tong.visitkorea.or.kr/cms/resource/22/2566722_image2_1.jpg",
-   "tel": "- 0507-1349-5299",
+   "tel": null,
    "modified": "2026-12-03",
    "setting": "mixed",
    "tags": [
@@ -22994,7 +23111,7 @@
    "lat": 37.3642,
    "lon": 127.16511,
    "image": "https://tong.visitkorea.or.kr/cms/resource/38/3527338_image2_1.jpg",
-   "tel": "031-717-4538",
+   "tel": null,
    "modified": "2026-12-02",
    "setting": "indoor",
    "tags": [
@@ -24282,7 +24399,7 @@
    "lat": 37.56346,
    "lon": 127.31827,
    "image": "https://tong.visitkorea.or.kr/cms/resource/80/3085180_image2_1.JPG",
-   "tel": "010-6698-5442",
+   "tel": null,
    "modified": "2026-12-02",
    "setting": "outdoor",
    "tags": [
