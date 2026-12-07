@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06 08:55",
+ "updatedAt": "2026-12-07 09:01",
  "isSample": false,
  "source": "한국관광공사 TourAPI",
  "items": [
@@ -805,46 +805,6 @@
    "homepage": "https://www.siheung.go.kr",
    "tip": "‘늠내’는 고구려시대의 ‘뻗어 나가는 땅’이라는 의미이다. 경기유일의 내만갯골을 지닌 시흥은 걷기에 더할 나위 없이 좋은 환경을 갖추고 있다. 아름다운 풍경과 걷기 좋은 길이 조화를 이루고 있는 늠…",
    "detailFetched": "2026-11-04"
-  },
-  {
-   "id": "4127713",
-   "contentTypeId": "15",
-   "name": "《소장품, 시대의 장면들》",
-   "area": "서울특별시 종로구",
-   "lat": 37.5805,
-   "lon": 127.00326,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/18/4127718_image2_1.jpg",
-   "tel": "02-760-4850",
-   "modified": "2026-10-16",
-   "period": {
-    "start": "2026-10-16",
-    "end": "2026-12-06"
-   },
-   "setting": "outdoor",
-   "tags": [
-    "museum"
-   ],
-   "emoji": "🏛️",
-   "ages": [
-    "kid",
-    "school"
-   ],
-   "price": {
-    "adult": 0,
-    "child": 0
-   },
-   "parking": null,
-   "parkingText": null,
-   "closedDays": [],
-   "closedDates": [],
-   "months": null,
-   "restText": null,
-   "seasonText": null,
-   "hours": "11:00~19:00",
-   "babyCarriage": null,
-   "homepage": null,
-   "tip": "《소장품, 시대의 장면들》은 아르코미술관 소장품 가운데 70점을 선별해, 한국 현대미술의 주요한 흐름과 아르코미술관의 전시 역사 속에서 소장품이 지닌 의미와 가치를 조명한다. 1970년대부터 200…",
-   "detailFetched": "2026-10-17"
   },
   {
    "id": "130105",
