@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08 15:02",
+ "updatedAt": "2026-12-09 12:32",
  "isSample": false,
  "source": "한국관광공사 TourAPI",
  "items": [
@@ -1639,7 +1639,7 @@
    "lat": 37.94467,
    "lon": 127.06445,
    "image": "https://tong.visitkorea.or.kr/cms/resource/42/4005842_image2_1.jpg",
-   "tel": "031-868-9610",
+   "tel": null,
    "modified": "2026-12-07",
    "setting": "indoor",
    "tags": [
@@ -1974,7 +1974,7 @@
    "lat": 38.00108,
    "lon": 126.99215,
    "image": "https://tong.visitkorea.or.kr/cms/resource/92/3064992_image2_1.jpg",
-   "tel": "※ 네이버 톡톡으로만 문의 가능",
+   "tel": null,
    "modified": "2026-12-07",
    "setting": "outdoor",
    "tags": [
@@ -2010,7 +2010,7 @@
    "lat": 38.21126,
    "lon": 127.15065,
    "image": "https://tong.visitkorea.or.kr/cms/resource/09/3002909_image2_1.jpg",
-   "tel": "031-834-2200",
+   "tel": null,
    "modified": "2026-12-07",
    "setting": "outdoor",
    "tags": [
@@ -2194,7 +2194,7 @@
    "lat": 37.66846,
    "lon": 126.7565,
    "image": "https://tong.visitkorea.or.kr/cms/resource/50/3590250_image2_1.jpg",
-   "tel": "031-8075-9168",
+   "tel": null,
    "modified": "2026-12-07",
    "setting": "indoor",
    "tags": [
@@ -4108,7 +4108,7 @@
    "lat": 37.27574,
    "lon": 127.05491,
    "image": "https://tong.visitkorea.or.kr/cms/resource/25/3543025_image2_1.jpg",
-   "tel": "031-210-2667",
+   "tel": null,
    "modified": "2026-12-07",
    "setting": "indoor",
    "tags": [
@@ -6448,7 +6448,7 @@
    "lat": 37.74696,
    "lon": 127.35953,
    "image": "https://tong.visitkorea.or.kr/cms/resource/42/2746942_image2_1.JPG",
-   "tel": "0507-1462-3121",
+   "tel": null,
    "modified": "2026-12-07",
    "setting": "outdoor",
    "tags": [
@@ -7016,8 +7016,8 @@
    "lat": 37.51411,
    "lon": 127.10406,
    "image": "https://tong.visitkorea.or.kr/cms/resource/45/2384845_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "1661-2000",
+   "modified": "2026-12-09",
    "setting": "indoor",
    "tags": [
     "craft",
@@ -7031,11 +7031,11 @@
     "school"
    ],
    "price": {
-    "adult": 35000,
-    "child": 31000
+    "adult": 37000,
+    "child": 33000
    },
-   "parking": 200,
-   "parkingText": "아쿠아리움 티켓 소지자 10분당 200원 (최대 4시간) / 이후 10분당 200원",
+   "parking": null,
+   "parkingText": "※ 홈페이지 또는 전화문의 요망",
    "closedDays": [],
    "closedDates": [],
    "months": null,
@@ -7043,9 +7043,9 @@
    "seasonText": null,
    "hours": "10:00~20:00",
    "babyCarriage": null,
-   "homepage": "https://www.lotteworld.com/aquarium",
+   "homepage": "https://www.lotteworld.com",
    "tip": "전 세계 5대양을 그대로 옮겨놓은 13개의 다양한 테마존에서 해양생물과의 특별한 만남을 가질 수 있다. 강에서 연안으로, 연안에서 바다로 생태계의 흐름을 따라 걸으며 자연의 경이로움을 경험할 수 있…",
-   "detailFetched": "2026-11-12"
+   "detailFetched": "2026-12-09"
   },
   {
    "id": "126498",
@@ -7295,48 +7295,6 @@
    "homepage": null,
    "tip": "마시안갯벌체험장은 인천 영종도 마시안해변에 위치한 갯벌생태체험장으로, 마시안마을 어촌계에서 운영하고 있다. 수도권에서 접근성이 좋고 해양 생태계가 비교적 잘 보전되어 있어 많은 방문객이 찾는다. 넓…",
    "detailFetched": "2026-12-04"
-  },
-  {
-   "id": "2759986",
-   "contentTypeId": "14",
-   "name": "마이크로박물관",
-   "area": "경기도 성남시",
-   "lat": 37.37028,
-   "lon": 127.10752,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/39/4124139_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-10-21",
-   "setting": "indoor",
-   "tags": [
-    "craft",
-    "animals",
-    "science",
-    "museum",
-    "play"
-   ],
-   "emoji": "🐾",
-   "ages": [
-    "kid",
-    "school"
-   ],
-   "price": {
-    "adult": 5000,
-    "child": 5000
-   },
-   "parking": null,
-   "parkingText": null,
-   "closedDays": [
-    1
-   ],
-   "closedDates": [],
-   "months": null,
-   "restText": "매주 월요일 / 설·추석 당일",
-   "seasonText": null,
-   "hours": "10:00~17:30",
-   "babyCarriage": "없음",
-   "homepage": "https://hlsi.co.kr/main/main.php",
-   "tip": "마이크로(Micro) 과학박물관은 국내 최초의 현미경 전문과학박물관으로 교육과학기술부가 인가한 비영리 재단법인 21세기 생명과학 문화 재단에서 운영하고 있다. 마이크로 과학박물관에서는 전자현미경과 …",
-   "detailFetched": "2026-10-22"
   },
   {
    "id": "2863621",
@@ -8599,8 +8557,8 @@
    "lat": 37.64248,
    "lon": 126.79537,
    "image": "https://tong.visitkorea.or.kr/cms/resource/31/4077931_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-10-07",
+   "tel": "031-932-0664",
+   "modified": "2026-12-09",
    "setting": "mixed",
    "tags": [
     "craft",
@@ -8624,8 +8582,8 @@
    "hours": "상시 개방",
    "babyCarriage": null,
    "homepage": "https://www.gys.or.kr/subpage/index/24",
-   "tip": "백석어린이공원은 백석동에 있는 어린이 교통공원이다. 어린이들의 교통사고 예방은 물론 교통사고에 스스로 대처할 수 있는 능력을 키워주고자 설립되었다. 실내 교육장인 안전 체험관에서는 어린이 눈높이에 …",
-   "detailFetched": "2026-10-09"
+   "tip": "백석어린이교통공원은 백석동에 있는 어린이 교통공원이다. 어린이들의 교통사고 예방은 물론 교통사고에 스스로 대처할 수 있는 능력을 키워주고자 설립되었다. 실내 교육장인 안전 체험관에서는 어린이 눈높이…",
+   "detailFetched": "2026-12-09"
   },
   {
    "id": "2633917",
@@ -8707,7 +8665,7 @@
    "lat": 37.78756,
    "lon": 126.70002,
    "image": "https://tong.visitkorea.or.kr/cms/resource/41/3353841_image2_1.jpg",
-   "tel": "031-949-0848",
+   "tel": null,
    "modified": "2026-12-07",
    "setting": "indoor",
    "tags": [
@@ -10492,8 +10450,8 @@
    "lat": 37.4252,
    "lon": 127.0156,
    "image": "https://tong.visitkorea.or.kr/cms/resource/81/3537381_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-19",
+   "tel": "서울대공원 조경과 02-500-7541",
+   "modified": "2026-12-09",
    "setting": "outdoor",
    "tags": [
     "feeding",
@@ -10519,7 +10477,7 @@
    "babyCarriage": null,
    "homepage": "https://grandpark.seoul.go.kr",
    "tip": "서울대공원 산림욕장길은 동물원 관리도로로 들어와 호주관 입구 또는 북문입구를 통해 이용할 수 있다. 총 7㎞로 약 2시간 30분 정도 소요된다. 산림욕장길은 호주관 입구에서 시작해서 선녀못이 있는 …",
-   "detailFetched": "2026-11-20"
+   "detailFetched": "2026-12-09"
   },
   {
    "id": "2734686",
@@ -10529,8 +10487,8 @@
    "lat": 37.43645,
    "lon": 127.0141,
    "image": "https://tong.visitkorea.or.kr/cms/resource/12/3000612_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-10-06",
+   "tel": "0507-1352-7870",
+   "modified": "2026-12-09",
    "setting": "outdoor",
    "tags": [
     "water",
@@ -10556,8 +10514,8 @@
    "hours": "체크인 12:00 체크아웃 10:00",
    "babyCarriage": null,
    "homepage": "http://www.seoulcamp.co.kr",
-   "tip": "과천 국립현대미술관에서 청계산 자락 안쪽에 위치한 서울대공원캠핑장은 서울에서 가까운 곳에 위치하고 있다. 청계산 계곡과 울창한 산림 등 과천의 천혜의 자연속에서 야영 및 취사, 피크닉, 레크리에이션…",
-   "detailFetched": "2026-10-09"
+   "tip": "과천 국립현대미술관 인근 청계산 자락에 위치한 서울대공원자연캠프장은 서울에서 가까운 곳에 위치하고 있다. 청계산 계곡과 울창한 산림 등 과천의 천혜의 자연속에서 야영 및 취사, 피크닉, 레크리에이션…",
+   "detailFetched": "2026-12-09"
   },
   {
    "id": "2640874",
@@ -11336,48 +11294,6 @@
    "homepage": "https://childlib.sen.go.kr/childlib",
    "tip": "서울특별시교육청 어린이도서관은 1979년 세계 어린이의 해를 기념하여 설립된 우리나라의 유일한 어린이 전용 공립도서관으로 인왕산 자락의 사직공원 안에 있다. 국내에서 발행되는 어린이와 관련된 각종 …",
    "detailFetched": "2026-10-17"
-  },
-  {
-   "id": "4178037",
-   "contentTypeId": "15",
-   "name": "서울한국춤페스티벌",
-   "area": "서울특별시 중구",
-   "lat": 37.55954,
-   "lon": 126.99474,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/40/4178040_image2_1.JPG",
-   "tel": "1800-4746",
-   "modified": "2026-11-26",
-   "period": {
-    "start": "2026-12-07",
-    "end": "2026-12-08"
-   },
-   "setting": "outdoor",
-   "tags": [
-    "craft",
-    "animals"
-   ],
-   "emoji": "🐾",
-   "ages": [
-    "baby",
-    "kid",
-    "school"
-   ],
-   "price": {
-    "adult": 0,
-    "child": 0
-   },
-   "parking": null,
-   "parkingText": null,
-   "closedDays": [],
-   "closedDates": [],
-   "months": null,
-   "restText": null,
-   "seasonText": null,
-   "hours": "11:00~20:30",
-   "babyCarriage": null,
-   "homepage": "https://www.moveseoul.kr/",
-   "tip": "2026 서울 한국춤 페스티벌은 전통에서 컨템포러리까지 한국춤의 흐름을 시민과 함께 즐기는 서울형 한국춤 축제로, 12월 7일부터 8일까지 서울남산국악당과 천우각 일대에서 개최된다.방문객들은 공연·…",
-   "detailFetched": "2026-11-27"
   },
   {
    "id": "2674763",
@@ -12257,8 +12173,8 @@
    "lat": 37.59898,
    "lon": 126.50825,
    "image": "https://tong.visitkorea.or.kr/cms/resource/67/4056167_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-04-07",
+   "tel": "032-937-7154",
+   "modified": "2026-12-09",
    "setting": "indoor",
    "tags": [
     "feeding",
@@ -12281,13 +12197,13 @@
    ],
    "closedDates": [],
    "months": null,
-   "restText": "매주 월요일 (※ 월요일 공휴일인 경우 개관)",
+   "restText": "매주 월요일 (단, 월요일 공휴일인 경우 개관)",
    "seasonText": null,
    "hours": "10:00~18:00",
    "babyCarriage": "없음",
    "homepage": "http://www.soundmuseum.kr/",
    "tip": "소리체험박물관은 악기의 발달사를 전문으로 보여주는 곳으로 악기, 음향기기를 과학교육의 도구로 활용하는 체험을 제공한다. 이 박물관에는 자연의 소리, 소리 과학관, 악기 박물관, 축음기 박물관 등 4…",
-   "detailFetched": "2026-10-09"
+   "detailFetched": "2026-12-09"
   },
   {
    "id": "3013977",
@@ -14841,7 +14757,7 @@
    "lat": 37.5164,
    "lon": 126.8633,
    "image": "https://tong.visitkorea.or.kr/cms/resource/54/3432554_image2_1.jpg",
-   "tel": "02-2021-8900",
+   "tel": null,
    "modified": "2026-12-07",
    "setting": "indoor",
    "tags": [
@@ -15986,11 +15902,11 @@
    "contentTypeId": "14",
    "name": "예아리박물관",
    "area": "경기도 용인시",
-   "lat": 37.14215,
-   "lon": 127.36295,
+   "lat": 37.14132,
+   "lon": 127.36426,
    "image": "https://tong.visitkorea.or.kr/cms/resource/88/3383488_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "031-323-7277",
+   "modified": "2026-12-09",
    "setting": "indoor",
    "tags": [
     "museum"
@@ -16019,7 +15935,7 @@
    "babyCarriage": "없음",
    "homepage": "http://yearee.com",
    "tip": "예아리박물관은 세계문화관, 한국문화관, 문화상품관, 기획전시관, 야외전시장으로 구성되어 있으며, 동서양의 상장례 관련 유물을 300여 점 전시하고 있다. 전시물은 유물의 보존 상태를 위하여 주기적으…",
-   "detailFetched": "2026-11-12"
+   "detailFetched": "2026-12-09"
   },
   {
    "id": "3012036",
@@ -16651,11 +16567,11 @@
    "contentTypeId": "14",
    "name": "용인시기후변화체험교육센터",
    "area": "경기도 용인시",
-   "lat": 37.22238,
-   "lon": 127.22292,
-   "image": "http://tong.visitkorea.or.kr/cms/resource/79/2773979_image2_1.jpg",
-   "tel": null,
-   "modified": "2025-01-08",
+   "lat": 37.22233,
+   "lon": 127.2229,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/79/2773979_image2_1.jpg",
+   "tel": "031-324-4878",
+   "modified": "2026-12-09",
    "setting": "indoor",
    "tags": [
     "craft"
@@ -16671,7 +16587,7 @@
     "child": 0
    },
    "parking": null,
-   "parkingText": "가능",
+   "parkingText": null,
    "closedDays": [
     1
    ],
@@ -16681,9 +16597,9 @@
    "seasonText": null,
    "hours": "09:00~17:00",
    "babyCarriage": "없음",
-   "homepage": "https://www.yongin.go.kr/home/www/www12/www12_02/www12_02_01/www12_02_01_01.jsp",
-   "tip": "지구온난화로 인한 기후변화는 가뭄, 폭우, 폭설, 기온상승, 질병 발생 등 인류 생활에 심각한 영향을 주고 있다. 이에 용인시는 미래의 주역인 어린이 (어린이집, 유치원, 초등학교 등)를 대상으로 …",
-   "detailFetched": "2026-10-10"
+   "homepage": "https://www.yongin.go.kr",
+   "tip": "지구온난화로 인한 기후변화는 가뭄, 폭우, 폭설, 기온상승, 질병 발생 등 인류 생활에 심각한 영향을 주고 있다. 용인시는 어린이들이 지구온난화의 심각성과 생활 속 친환경 실천 방법을 배울 수 있도…",
+   "detailFetched": "2026-12-09"
   },
   {
    "id": "2734982",
@@ -16962,7 +16878,7 @@
    "lat": 37.70547,
    "lon": 126.71356,
    "image": "https://tong.visitkorea.or.kr/cms/resource/60/3531060_image2_1.jpg",
-   "tel": "031-935-6275",
+   "tel": null,
    "modified": "2026-12-07",
    "setting": "outdoor",
    "tags": [
@@ -18184,8 +18100,8 @@
    "lat": 37.05657,
    "lon": 127.36284,
    "image": "https://tong.visitkorea.or.kr/cms/resource/40/3558740_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "031-670-6550~4",
+   "modified": "2026-12-09",
    "setting": "indoor",
    "tags": [
     "museum"
@@ -18206,11 +18122,11 @@
    "months": null,
    "restText": "주말 및 공휴일",
    "seasonText": null,
-   "hours": "10:00~17:00",
+   "hours": "10:00~15:00",
    "babyCarriage": null,
    "homepage": "https://www.dima.ac.kr/micro/dima_sound.html",
-   "tip": "이경순 선생이 기증한 소장 작품으로 건립된 영화 소리박물관이다. 이경순(1921~2008) 선생은 , 등 한국영화 3,500여 편을 녹음한 한국 영화 녹음 분야의 선구자로 후진 양성과 음향 및 녹음…",
-   "detailFetched": "2026-11-12"
+   "tip": "이경순 소리박물관은 이경순 선생이 기증한 소장 작품으로 건립된 영화 소리 박물관이다. 이경순(1921~2008) 선생은 , 등 한국영화 3,500여 편을 녹음한 한국 영화 녹음 분야의 선구자로 후진…",
+   "detailFetched": "2026-12-09"
   },
   {
    "id": "2763788",
@@ -18384,7 +18300,7 @@
    "lat": 37.476,
    "lon": 126.61849,
    "image": "https://tong.visitkorea.or.kr/cms/resource/59/4102059_image2_1.jpg",
-   "tel": "032-764-0488",
+   "tel": null,
    "modified": "2026-12-07",
    "setting": "indoor",
    "tags": [
@@ -19738,7 +19654,7 @@
    "lat": 37.47311,
    "lon": 126.62086,
    "image": null,
-   "tel": "032-765-0780",
+   "tel": null,
    "modified": "2026-12-07",
    "setting": "indoor",
    "tags": [
@@ -21006,8 +20922,8 @@
    "lat": 37.34737,
    "lon": 126.91813,
    "image": "https://tong.visitkorea.or.kr/cms/resource/16/4079016_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-06-24",
+   "tel": "031-390-7666",
+   "modified": "2026-12-09",
    "setting": "outdoor",
    "tags": [
     "nature"
@@ -21030,7 +20946,7 @@
    "babyCarriage": null,
    "homepage": "https://www.gunpo.go.kr/chomakgol/contents.do?key=2300",
    "tip": "경기도 군포시에 위치한 초막골생태공원 느티나무 야영장은 일반 캠핑과 글램핑을 함께 즐길 수 있는 공간이다. 글램핑 고급형은 내부에 침대, 냉난방기, 개수대, 냉장고, TV, 취사도구, 식기류, 화장…",
-   "detailFetched": "2026-10-09"
+   "detailFetched": "2026-12-09"
   },
   {
    "id": "130263",
@@ -21156,8 +21072,8 @@
    "lat": 37.57144,
    "lon": 126.99021,
    "image": "https://tong.visitkorea.or.kr/cms/resource/25/4153325_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-16",
+   "tel": "02-3672-2005",
+   "modified": "2026-12-09",
    "setting": "indoor",
    "tags": [
     "museum"
@@ -21183,8 +21099,8 @@
    "hours": "09:00~18:00",
    "babyCarriage": null,
    "homepage": "http://cwdmuseum.com",
-   "tip": "2008년에 개관한 춘원당 한방 박물관은 한의학의 살아있는 역사와 전통을 느낄 수 있는 한방 복합문화공간으로 한의학에 관련된 다양한 유물을 수집·보존·연구하며, 상설전을 비롯한 특별전을 개최함으로써…",
-   "detailFetched": "2026-11-17"
+   "tip": "2008년에 개관한 춘원당한의약박물관은 한의학의 살아있는 역사와 전통을 느낄 수 있는 한방 복합문화공간으로 한의학에 관련된 다양한 유물을 수집·보존·연구하며, 상설전을 비롯한 특별전을 개최함으로써 …",
+   "detailFetched": "2026-12-09"
   },
   {
    "id": "2498600",
@@ -21495,7 +21411,7 @@
    "lon": 127.05449,
    "image": "https://tong.visitkorea.or.kr/cms/resource/21/4058721_image2_1.png",
    "tel": "031-259-4724",
-   "modified": "2026-04-17",
+   "modified": "2026-12-09",
    "period": {
     "start": "2026-04-18",
     "end": "2026-12-15"
@@ -21524,8 +21440,8 @@
    "hours": "10:00~18:00",
    "babyCarriage": null,
    "homepage": null,
-   "tip": "경기도 컬처라운지 '경기, 장'은 경기도의 로컬 콘텐츠를 한자리에서 소개하는 복합 문화 공간이다. 해당 공간은 방문객이 지역 기반 콘텐츠를 직접 경험할 수 있도록 체험형 중심 구조로 구서오디어 있다…",
-   "detailFetched": "2026-10-09"
+   "tip": "경기도 컬처라운지 '경기, 장'은 경기도의 로컬 콘텐츠를 한자리에서 소개하는 복합 문화 공간이다. 해당 공간은 방문객이 지역 기반 콘텐츠를 직접 경험할 수 있도록 체험형 중심 구조로 구성되어 있다.…",
+   "detailFetched": "2026-12-09"
   },
   {
    "id": "231972",
@@ -22341,7 +22257,7 @@
    "lat": 37.71485,
    "lon": 126.6869,
    "image": "https://tong.visitkorea.or.kr/cms/resource/52/3540652_image2_1.jpg",
-   "tel": "031-955-3727",
+   "tel": null,
    "modified": "2026-12-07",
    "setting": "indoor",
    "tags": [
@@ -22462,8 +22378,8 @@
    "lat": 37.40093,
    "lon": 127.09558,
    "image": "https://tong.visitkorea.or.kr/cms/resource/07/3053407_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "031-729-1792~4",
+   "modified": "2026-12-09",
    "setting": "indoor",
    "tags": [
     "museum"
@@ -22489,8 +22405,8 @@
    "hours": "09:00~18:00",
    "babyCarriage": "없음",
    "homepage": "https://museum.seongnam.go.kr/pangyo",
-   "tip": "2013년에 개관한 판교박물관은 판교 개발 당시 발굴된 한성백제 돌방무덤 9기와 고구려 돌방무덤 2기의 보존 및 활용을 위해 건립된 박물관으로, 삼국시대 유적을 비롯하여 판교에서 출토된 유물들을 통…",
-   "detailFetched": "2026-11-12"
+   "tip": "판교박물관은 경기도 성남시 분당구 판교동에 있는 공립박물관이다. 판교 개발 과정에서 발굴된 삼국시대 돌방무덤을 보존하고 지역의 역사와 문화를 알리기 위해 2013년 문을 열었다. 건물은 지하 1층과…",
+   "detailFetched": "2026-12-09"
   },
   {
    "id": "3032823",
@@ -23768,7 +23684,7 @@
    "lat": 37.57389,
    "lon": 126.99209,
    "image": "https://tong.visitkorea.or.kr/cms/resource/28/3013028_image2_1.jpg",
-   "tel": "02-765-9286",
+   "tel": null,
    "modified": "2026-12-07",
    "setting": "indoor",
    "tags": [
@@ -24268,6 +24184,48 @@
    "homepage": "https://blog.naver.com/07yrkim",
    "tip": "한상수자수박물관은 국가무형유산 제80호 자수장 기능보유자 한상수 선생이 설립한 한국자수 전문 박물관이다. 2005년 서울특별시 종로구 북촌한옥마을에 서울시 제20호 사립박물관으로 등록해 한국자수의 …",
    "detailFetched": "2026-11-04"
+  },
+  {
+   "id": "2759986",
+   "contentTypeId": "14",
+   "name": "한생연 마이크로과학관",
+   "area": "경기도 성남시",
+   "lat": 37.37028,
+   "lon": 127.10752,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/39/4124139_image2_1.jpg",
+   "tel": "031-711-0154",
+   "modified": "2026-12-09",
+   "setting": "indoor",
+   "tags": [
+    "craft",
+    "animals",
+    "science",
+    "museum",
+    "play"
+   ],
+   "emoji": "🐾",
+   "ages": [
+    "kid",
+    "school"
+   ],
+   "price": {
+    "adult": 5000,
+    "child": 5000
+   },
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [
+    1
+   ],
+   "closedDates": [],
+   "months": null,
+   "restText": "매주 월요일 / 설·추석 당일",
+   "seasonText": null,
+   "hours": "10:00~17:30",
+   "babyCarriage": "없음",
+   "homepage": "https://hlsi.co.kr/main/main.php",
+   "tip": "한생연 마이크로과학관은 국내 최초의 현미경 전문과학박물관으로 교육과학기술부가 인가한 비영리 재단법인 21세기 생명과학 문화재단에서 운영하고 있다. 이곳에서는 전자현미경과 200년 전의 현미경을 비롯…",
+   "detailFetched": "2026-12-09"
   },
   {
    "id": "2760301",
