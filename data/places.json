@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10 16:30",
+ "updatedAt": "2026-12-11 18:03",
  "isSample": false,
  "source": "한국관광공사 TourAPI",
  "items": [
@@ -637,7 +637,7 @@
    "lat": 37.4822,
    "lon": 126.7593,
    "image": "https://tong.visitkorea.or.kr/cms/resource/12/3575612_image2_1.jpg",
-   "tel": "부천시청 콘텐츠관광과 032-625-9353",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "indoor",
    "tags": [
@@ -1199,7 +1199,7 @@
    "lat": 37.71483,
    "lon": 126.45388,
    "image": "https://tong.visitkorea.or.kr/cms/resource/66/2961566_image2_1.jpg",
-   "tel": "강화자연휴양림 032-937-7482 강화레포츠파크 0507-1372-7481",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "outdoor",
    "tags": [
@@ -2866,6 +2866,48 @@
    "detailFetched": "2026-11-17"
   },
   {
+   "id": "674004",
+   "contentTypeId": "15",
+   "name": "광진구 아차산 새해맞이 축제",
+   "area": "서울특별시 광진구",
+   "lat": 37.5519,
+   "lon": 127.10125,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image2_1.jpg",
+   "tel": "02-450-7596",
+   "modified": "2026-12-10",
+   "period": {
+    "start": "2027-01-01",
+    "end": "2027-01-01"
+   },
+   "setting": "outdoor",
+   "tags": [
+    "craft",
+    "animals"
+   ],
+   "emoji": "🐾",
+   "ages": [
+    "baby",
+    "kid",
+    "school"
+   ],
+   "price": {
+    "adult": 0,
+    "child": 0
+   },
+   "parking": null,
+   "parkingText": null,
+   "closedDays": [],
+   "closedDates": [],
+   "months": null,
+   "restText": null,
+   "seasonText": null,
+   "hours": "06:00~10:00",
+   "babyCarriage": null,
+   "homepage": null,
+   "tip": "2027 아차산 새해맞이 행사는 2027년 1월 1일 새해를 맞아 서울특별시 광진구 아차산 일대에서 개최되는 새해맞이 축제이다. 아차산은 서울 도심에서 일출을 감상할 수 있는 대표적인 해맞이 명소로…",
+   "detailFetched": "2026-12-11"
+  },
+  {
    "id": "2553960",
    "contentTypeId": "12",
    "name": "구로공단 노동자생활체험관",
@@ -4187,7 +4229,7 @@
    "lat": 37.55687,
    "lon": 126.80887,
    "image": "https://tong.visitkorea.or.kr/cms/resource/14/3569014_image2_1.jpg",
-   "tel": "02-6940-3198",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "indoor",
    "tags": [
@@ -4563,7 +4605,7 @@
    "lat": 37.47837,
    "lon": 127.27931,
    "image": "https://tong.visitkorea.or.kr/cms/resource/51/3082251_image2_1.JPG",
-   "tel": "0507-1307-3702",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "outdoor",
    "tags": [
@@ -6019,8 +6061,8 @@
    "lat": 37.17233,
    "lon": 126.25987,
    "image": "https://tong.visitkorea.or.kr/cms/resource/01/4068101_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-05-27",
+   "tel": "032-851-8881",
+   "modified": "2026-12-10",
    "setting": "indoor",
    "tags": [
     "craft",
@@ -6032,7 +6074,10 @@
     "kid",
     "school"
    ],
-   "price": null,
+   "price": {
+    "adult": 0,
+    "child": 0
+   },
    "parking": null,
    "parkingText": null,
    "closedDays": [
@@ -6043,13 +6088,13 @@
    ],
    "closedDates": [],
    "months": null,
-   "restText": "매주 월요일, 화요일, 수요일, 목요일",
+   "restText": "매주 월요일/화요일/수요일/목요일",
    "seasonText": null,
    "hours": "10:00~14:00",
    "babyCarriage": null,
    "homepage": "http://www.daeijakdo.kr/",
    "tip": "대이작도해양생태관은 대이작도의 생태환경, 서식하는 생물, 지리적 특징, 풀등에 대해 자세히 알 수 있도록 조성되어 있다. 또한 모래를 이용한 다양한 체험과 기념촬영도 할 수 있다. 2층에는 대이작도…",
-   "detailFetched": "2026-10-09"
+   "detailFetched": "2026-12-11"
   },
   {
    "id": "1849416",
@@ -6829,8 +6874,8 @@
    "lat": 37.46877,
    "lon": 127.53246,
    "image": "https://tong.visitkorea.or.kr/cms/resource/55/3031955_image2_1.JPG",
-   "tel": null,
-   "modified": "2026-04-15",
+   "tel": "031-773-8206",
+   "modified": "2026-12-10",
    "setting": "outdoor",
    "tags": [
     "play"
@@ -6850,13 +6895,13 @@
    ],
    "closedDates": [],
    "months": null,
-   "restText": "매주 화요일~수요일※ 우천 시 휴장함으로 자세한 사항은 전화 문의 요망",
+   "restText": "매주 화요일~수요일※ 우천 시 휴장하므로 자세한 사항은 전화 문의 요망",
    "seasonText": null,
    "hours": "11:00~17:00",
    "babyCarriage": null,
    "homepage": null,
-   "tip": "레저테마파크는 양평군 개군면 소노휴 리조트 안에 위치하고 있다. 레저테마파크의 주요 이용 시설은 서바이벌 게임, 레저 고카트, 타깃 사격 등이고 아이들이 좋아하는 트램펄린도 설치되어 있다. 서바이벌…",
-   "detailFetched": "2026-10-09"
+   "tip": "레저테마파크는 양평군 개군면 소노벨 양평 안에 위치하고 있다. 레저테마파크의 주요 이용 시설은 서바이벌 게임, 레저 고카트, 타깃 사격 등이고 아이들이 좋아하는 트램펄린도 설치되어 있다. 서바이벌은…",
+   "detailFetched": "2026-12-11"
   },
   {
    "id": "2946635",
@@ -7492,8 +7537,8 @@
    "lat": 37.61113,
    "lon": 126.99998,
    "image": "https://tong.visitkorea.or.kr/cms/resource/82/3084482_image2_1.JPG",
-   "tel": null,
-   "modified": "2026-04-09",
+   "tel": "02-909-4210",
+   "modified": "2026-12-10",
    "setting": "indoor",
    "tags": [
     "craft",
@@ -7524,7 +7569,7 @@
    "babyCarriage": null,
    "homepage": "https://museum.kookmin.ac.kr",
    "tip": "명원박물관은 성곡도서관 5층에 있던 국민대학교 박물관과 우리나라 차 문화 보급에 힘써 온 명원민속관을 통합하여 2022년 개관한 박물관이다. 이름인 명원은 ‘차의 향기를 머금은 아름다운 뜰’을 의미…",
-   "detailFetched": "2026-10-09"
+   "detailFetched": "2026-12-11"
   },
   {
    "id": "1200255",
@@ -7648,7 +7693,7 @@
    "lat": 37.52923,
    "lon": 126.88045,
    "image": "https://tong.visitkorea.or.kr/cms/resource/06/3486306_image2_1.jpg",
-   "tel": "02-2649-8454~6",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "indoor",
    "tags": [],
@@ -10335,7 +10380,7 @@
    "lat": 37.57661,
    "lon": 126.98326,
    "image": "https://tong.visitkorea.or.kr/cms/resource/01/4159201_image2_1.jpg",
-   "tel": "02-6450-7000",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "indoor",
    "tags": [
@@ -11598,7 +11643,7 @@
    "lat": 37.21144,
    "lon": 127.10797,
    "image": "https://tong.visitkorea.or.kr/cms/resource/19/3538719_image2_1.jpg",
-   "tel": "화성시 동부공원관리과 031-5189-6606",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "outdoor",
    "tags": [
@@ -12292,8 +12337,8 @@
    "lat": 37.58067,
    "lon": 127.31422,
    "image": "https://tong.visitkorea.or.kr/cms/resource/45/3013945_image2_1.JPG",
-   "tel": null,
-   "modified": "2026-04-28",
+   "tel": "031-576-4816",
+   "modified": "2026-12-10",
    "setting": "outdoor",
    "tags": [
     "feeding",
@@ -12320,7 +12365,7 @@
    "babyCarriage": null,
    "homepage": "https://blog.naver.com/sosorifarm",
    "tip": "소소리농장은 30년 차 베테랑 부부 농부와 동물과 식물, 자연을 사랑하는 청년 여성 농부가 함께 운영하는 4,000여 평 규모의 친환경 체험교육농장이다. 계절별로 진행되는 자연 생태 체험과 수확철에…",
-   "detailFetched": "2026-10-09"
+   "detailFetched": "2026-12-11"
   },
   {
    "id": "2792562",
@@ -12872,8 +12917,8 @@
    "lat": 37.18301,
    "lon": 127.30814,
    "image": "https://tong.visitkorea.or.kr/cms/resource/99/2729099_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-09-29",
+   "tel": "031-339-1599",
+   "modified": "2026-12-10",
    "setting": "outdoor",
    "tags": [
     "foliage",
@@ -12897,8 +12942,8 @@
    "hours": "- 입실 14:00- 퇴실 12:00",
    "babyCarriage": null,
    "homepage": "http://yongincamp.com/default",
-   "tip": "숲속의안뜰은 경기 용인시 처인구 외곽에 위치한 캠핑장으로 도심과 멀지 않은 곳에서 힐링할 수 있다. 2개의 캠핑구역에 16개 사이트와 3개의 펜션이 준비되어 있다. 넓은 공간에 적은 수의 사이트로 …",
-   "detailFetched": "2026-10-09"
+   "tip": "숲속에안뜰은 경기 용인시 처인구 외곽에 위치한 캠핑장으로 도심과 멀지 않은 곳에서 힐링할 수 있다. 2개의 캠핑구역에 16개 사이트와 3개의 펜션이 준비되어 있다. 넓은 공간에 적은 수의 사이트로 …",
+   "detailFetched": "2026-12-11"
   },
   {
    "id": "2734817",
@@ -13552,7 +13597,7 @@
    "lat": 37.19719,
    "lon": 127.09777,
    "image": null,
-   "tel": "0507-1310-4028",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "outdoor",
    "tags": [
@@ -13663,7 +13708,7 @@
    "lat": 37.79163,
    "lon": 126.69558,
    "image": "https://tong.visitkorea.or.kr/cms/resource/68/3003168_image2_1.jpg",
-   "tel": "070-4224-8385",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "indoor",
    "tags": [
@@ -13968,9 +14013,9 @@
    "area": "경기도 안산시",
    "lat": 37.32296,
    "lon": 126.81722,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/96/3081396_image2_1.JPG",
-   "tel": null,
-   "modified": "2026-12-01",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/21/4255521_image2_1.jpg",
+   "tel": "031-369-1694",
+   "modified": "2026-12-10",
    "setting": "indoor",
    "tags": [
     "animals",
@@ -14000,7 +14045,7 @@
    "babyCarriage": null,
    "homepage": "https://ansan.go.kr",
    "tip": "안산산업역사박물관은 대한민국 산업화에 지대한 영향을 끼쳤던 안산의 산업사와 변천사를 한눈에 살펴볼 수 있는 복합문화공간이다. 1만여 점의 산업 유물이 전시되어 있고 도시발전을 함께한 시민들의 이야기…",
-   "detailFetched": "2026-12-03"
+   "detailFetched": "2026-12-11"
   },
   {
    "id": "3035802",
@@ -15103,7 +15148,7 @@
    "lat": 37.5154,
    "lon": 127.62885,
    "image": "https://tong.visitkorea.or.kr/cms/resource/67/3337867_image2_1.jpg",
-   "tel": "031-774-4512",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "outdoor",
    "tags": [
@@ -16771,8 +16816,8 @@
    "lat": 37.24944,
    "lon": 127.12876,
    "image": "https://tong.visitkorea.or.kr/cms/resource/15/3012515_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-04-29",
+   "tel": "031-287-3245",
+   "modified": "2026-12-10",
    "setting": "indoor",
    "tags": [
     "craft",
@@ -16791,13 +16836,13 @@
    "closedDays": [],
    "closedDates": [],
    "months": null,
-   "restText": "매달 5주차 모든 요일 / 법정공휴일※ 자세한 사항은 홈페이지 혹은 전화 문의 요망",
+   "restText": "매월 5주차 모든 요일 / 법정공휴일※ 자세한 사항은 홈페이지 또는 전화 문의 요망",
    "seasonText": null,
    "hours": "14:30~23:30",
    "babyCarriage": null,
    "homepage": "https://cafe.naver.com/astrocamp",
    "tip": "한국민속촌 인근에 위치한 용인어린이천문대는 도심 속에서도 밤하늘을 관측할 수 있는 천문대이다. 초등학생 어린이들을 대상으로 우주과학 지식을 나누고 천문학에 대한 이해와 견문을 넓힐 수 있도록 교육하…",
-   "detailFetched": "2026-10-09"
+   "detailFetched": "2026-12-11"
   },
   {
    "id": "809149",
@@ -17373,7 +17418,7 @@
    "lat": 37.00234,
    "lon": 126.82167,
    "image": "https://tong.visitkorea.or.kr/cms/resource/88/3528188_image2_1.jpg",
-   "tel": "031-682-3169",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "indoor",
    "tags": [
@@ -19311,7 +19356,7 @@
    "lat": 37.94244,
    "lon": 127.06601,
    "image": "https://tong.visitkorea.or.kr/cms/resource/03/4124103_image2_1.jpg",
-   "tel": "031-860-3330~3",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "indoor",
    "tags": [
@@ -22010,8 +22055,8 @@
    "lat": 37.1933,
    "lon": 126.64523,
    "image": "https://tong.visitkorea.or.kr/cms/resource/18/3530818_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-10-19",
+   "tel": "0507-1322-3745",
+   "modified": "2026-12-10",
    "setting": "outdoor",
    "tags": [
     "craft",
@@ -22032,11 +22077,11 @@
    "months": null,
    "restText": "연중무휴",
    "seasonText": null,
-   "hours": "09:00~18:00",
+   "hours": "체험별로 상이함※ 자세한 이용시간은 전화 문의 요망",
    "babyCarriage": null,
    "homepage": "https://www.tando.kr/",
-   "tip": "경기도 안산시 단원구에 위치한 탄도어촌계 마을은 탄도항 주변으로 어업에 종사하는 마을로 관광자원과 더불이 일출과 일몰을 모두 볼 수 있는 곳으로 각광받고 있는 여행지이다. 탄도어촌체험마을에서는 갯벌…",
-   "detailFetched": "2026-10-20"
+   "tip": "경기도 안산시 단원구에 위치한 탄도어촌계 마을은 탄도항 주변으로 어업에 종사하는 마을로 관광자원과 더불어 일출과 일몰을 모두 볼 수 있는 곳으로 각광받고 있는 여행지이다. 탄도어촌체험마을에서는 갯벌…",
+   "detailFetched": "2026-12-11"
   },
   {
    "id": "2760806",
@@ -22046,8 +22091,8 @@
    "lat": 37.4478,
    "lon": 127.1184,
    "image": "https://tong.visitkorea.or.kr/cms/resource/71/3541771_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-10-19",
+   "tel": "성남시청 환경정책과 031-729-3153",
+   "modified": "2026-12-10",
    "setting": "outdoor",
    "tags": [
     "craft",
@@ -22072,8 +22117,8 @@
    "hours": "상시 개방",
    "babyCarriage": null,
    "homepage": "https://eco.seongnam.go.kr",
-   "tip": "탄천태평습지생태원은 급격한 도시화와 탄천 오염으로 멸종위기에 처한 민물고기 등 생물 종 복원을 통해 생태환경 개선 및 도시 생태축의 핵심인 하천생태계 복원 기틀을 마련하고자 2009년에 조성되었다.…",
-   "detailFetched": "2026-10-20"
+   "tip": "탄천민물고기습지생태원은 성남시 태평동 탄천 일원에 조성된 습지생태 공간이다. 이곳은 급격한 도시화와 탄천 오염으로 멸종위기에 처한 민물고기 등 생물 종 복원을 통해 생태환경 개선 및 도시 생태축의 …",
+   "detailFetched": "2026-12-11"
   },
   {
    "id": "2553398",
@@ -23218,7 +23263,7 @@
    "lat": 37.52928,
    "lon": 127.07396,
    "image": "https://tong.visitkorea.or.kr/cms/resource/95/1985295_image2_1.jpg",
-   "tel": "02-452-5955",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "outdoor",
    "tags": [
@@ -23852,7 +23897,7 @@
    "lat": 37.47007,
    "lon": 126.60024,
    "image": null,
-   "tel": "032-440-4710",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "indoor",
    "tags": [
