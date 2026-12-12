@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11 18:03",
+ "updatedAt": "2026-12-12 18:20",
  "isSample": false,
  "source": "한국관광공사 TourAPI",
  "items": [
@@ -814,8 +814,8 @@
    "lat": 37.41817,
    "lon": 126.65759,
    "image": "https://tong.visitkorea.or.kr/cms/resource/92/4099992_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "032-833-4747",
+   "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
     "craft",
@@ -845,8 +845,8 @@
    "hours": "09:00~17:00",
    "babyCarriage": null,
    "homepage": "https://www.gachonmuseum.or.kr",
-   "tip": "가천박물관은 인천 유일의 국보를 소장하고 있으며, 인천에서 가장 많은 국가지정문화유산을 보유한 박물관이다. 우리나라 의료의 역사와 문화를 살펴볼 수 있는 의료사 전문 박물관으로, 전통의학부터 현대의…",
-   "detailFetched": "2026-11-12"
+   "tip": "가천박물관은 우리나라 의료의 역사와 문화를 살펴볼 수 있는 의료사 전문 박물관으로, 전통의학부터 현대의학까지 다양한 의료사 자료를 소장·전시하고 있다. 또한 창간호 소장처로서 한국 근현대 잡지의 역…",
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "3077222",
@@ -1124,8 +1124,8 @@
    "lat": 37.60736,
    "lon": 126.51839,
    "image": "https://tong.visitkorea.or.kr/cms/resource/06/3000906_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-18",
+   "tel": "0507-1386-2307",
+   "modified": "2026-12-11",
    "setting": "outdoor",
    "tags": [
     "feeding",
@@ -1152,7 +1152,7 @@
    "babyCarriage": null,
    "homepage": "https://www.instagram.com/gnfarm_",
    "tip": "강화도 길상면에 위치한 자연 체험농장은 다양한 대상에 맞춤형 서비스를 제공하는 체험학습장이다. 말 아저씨의 오랜 경험과 노하우를 바탕으로 말과 교감하며 배우는 승마 체험을 비롯하여 사륜 오토바이를 …",
-   "detailFetched": "2026-11-19"
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "2599177",
@@ -1473,8 +1473,8 @@
    "lat": 37.17844,
    "lon": 127.06273,
    "image": "https://tong.visitkorea.or.kr/cms/resource/61/3002961_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-10-12",
+   "tel": "031-288-1004",
+   "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
     "craft",
@@ -1503,8 +1503,8 @@
    "hours": "09:00~17:00",
    "babyCarriage": null,
    "homepage": "https://ggsec.gg.go.kr",
-   "tip": "경기도국민안전체험관은 1호선 오산대역 부근에 위치한 전국 최다 안전체험시설이다. 국민의 위기 대처 능력 향상과 생활 속 안전 문화 정착을 위해 경기도, 행정안전부, 오산시가 협력하여 2022년 4월…",
-   "detailFetched": "2026-10-13"
+   "tip": "경기도국민안전체험관은 1호선 오산대역 부근에 위치한 안전 체험 시설이다. 국민의 위기 대처 능력 향상과 생활 속 안전 문화 정착을 위해 경기도, 행정안전부, 오산시가 협력하여 2022년 4월 21일…",
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "130136",
@@ -1757,8 +1757,8 @@
    "lat": 37.28974,
    "lon": 126.58116,
    "image": "https://tong.visitkorea.or.kr/cms/resource/17/3081417_image2_1.JPG",
-   "tel": null,
-   "modified": "2026-04-10",
+   "tel": "0507-1467-5019",
+   "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
     "craft"
@@ -1782,8 +1782,8 @@
    "hours": "09:00~18:00",
    "babyCarriage": null,
    "homepage": "https://ggmsec.ggbada.co.kr/",
-   "tip": "경기도해양안전체험관은 해양 재난과 사고를 대비한 안전 지식과 생존 기술을 배우는 국내 최초의 해양 안전 전문 체험관이다. 2021년에 문을 연 경기해양안전체험관은 가상의 재난 상황을 보다 실감 나게…",
-   "detailFetched": "2026-10-09"
+   "tip": "경기해양안전체험관은 해양 재난과 사고에 대비한 안전 지식과 생존 기술을 배우는 국내 최초의 해양 안전 전문 체험관이다. 2021년에 문을 연 경기해양안전체험관은 가상의 재난 상황을 보다 실감 나게 …",
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "630741",
@@ -2272,8 +2272,8 @@
    "lat": 37.62942,
    "lon": 126.83091,
    "image": "https://tong.visitkorea.or.kr/cms/resource/41/4070841_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "031-839-0300",
+   "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
     "craft",
@@ -2304,8 +2304,8 @@
    "hours": "10:00~17:30",
    "babyCarriage": "가능",
    "homepage": "https://www.goyangcm.or.kr/",
-   "tip": "2016년에 개관한 고양어린이박물관은 경기 북부 최대 규모의 어린이박물관으로 12개의 기획·상설전시실 및 체험물로 구성되어 있다. 자연, 환경, 건축, 예술 등 다양한 테마로 구성된 체험 전시로 어…",
-   "detailFetched": "2026-11-12"
+   "tip": "2016년에 개관한 고양어린이박물관은 기획·상설전시실과 체험 공간을 갖추고 있다. 자연, 환경, 건축, 예술 등 다양한 테마로 구성된 체험 전시로 어린이 가족의 오감을 만족시키며, 어린이의 발달 과…",
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "4183385",
@@ -3627,8 +3627,8 @@
    "lat": 37.78667,
    "lon": 126.69392,
    "image": "https://tong.visitkorea.or.kr/cms/resource/45/3505445_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "031-580-5800",
+   "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
     "animals",
@@ -3643,8 +3643,8 @@
     "adult": 0,
     "child": 0
    },
-   "parking": null,
-   "parkingText": null,
+   "parking": 0,
+   "parkingText": "무료",
    "closedDays": [
     1
    ],
@@ -3657,8 +3657,8 @@
    "hours": "10:00~18:00",
    "babyCarriage": null,
    "homepage": "https://www.nfm.go.kr/paju",
-   "tip": "국립민속박물관 파주는 경기도 북부지역 첫 국립박물관으로 2021년 7월 경기도 파주시 탄현면에 개관하였다. 유물과 아카이브 자료를 보관하고 관리하는 동시에 전시기법을 접목한 개방형 수장고이다. 총 …",
-   "detailFetched": "2026-11-12"
+   "tip": "국립민속박물관 파주는 국립박물관으로 2021년 7월 경기도 파주시 탄현면에 개관하였다. 유물과 아카이브 자료를 보관하고 관리하는 동시에 전시기법을 접목한 개방형 수장고이다. 총 15개 수장고에 약 …",
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "127171",
@@ -6061,7 +6061,7 @@
    "lat": 37.17233,
    "lon": 126.25987,
    "image": "https://tong.visitkorea.or.kr/cms/resource/01/4068101_image2_1.jpg",
-   "tel": "032-851-8881",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "indoor",
    "tags": [
@@ -6874,7 +6874,7 @@
    "lat": 37.46877,
    "lon": 127.53246,
    "image": "https://tong.visitkorea.or.kr/cms/resource/55/3031955_image2_1.JPG",
-   "tel": "031-773-8206",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "outdoor",
    "tags": [
@@ -7537,7 +7537,7 @@
    "lat": 37.61113,
    "lon": 126.99998,
    "image": "https://tong.visitkorea.or.kr/cms/resource/82/3084482_image2_1.JPG",
-   "tel": "02-909-4210",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "indoor",
    "tags": [
@@ -8887,41 +8887,6 @@
    "homepage": "https://www.instagram.com/starvillagefarm/",
    "tip": "남양주 진건읍에 있는 별마을딸기체험농장은 730평 규모의 비닐하우스 농장에서 유기농 인증과 GAP를 받은 딸기를 생산하고 있다. 이곳의 딸기는 꿀벌을 이용한 수정 방식인 꿀벌 수분 방식과 수경재배로…",
    "detailFetched": "2026-10-09"
-  },
-  {
-   "id": "2734284",
-   "contentTypeId": "28",
-   "name": "별을다는아이",
-   "area": "경기도 양주시",
-   "lat": 37.74379,
-   "lon": 126.9522,
-   "image": "http://tong.visitkorea.or.kr/cms/resource/34/2797334_image2_1.jpg",
-   "tel": null,
-   "modified": "2025-06-23",
-   "setting": "outdoor",
-   "tags": [
-    "foliage",
-    "nature"
-   ],
-   "emoji": "🍁",
-   "ages": [
-    "baby",
-    "kid",
-    "school"
-   ],
-   "price": null,
-   "parking": null,
-   "parkingText": null,
-   "closedDays": [],
-   "closedDates": [],
-   "months": null,
-   "restText": null,
-   "seasonText": null,
-   "hours": "이용시간 정보 없음",
-   "babyCarriage": null,
-   "homepage": "https://cafe.naver.com/star336",
-   "tip": "숲 뷰가 아름다운 별을다는아이 캠핑장은 전체 사이트가 파쇄석으로 구성되어 있다. 캠핑장 주변 곳곳에 숨겨진 산책로를 따라 걷다 보면 아름다운 비경을 만나게 된다. 특히 숲 쪽 사이트는 간격이 더 여…",
-   "detailFetched": "2026-10-10"
   },
   {
    "id": "1091608",
@@ -11573,9 +11538,9 @@
    "area": "경기도 용인시",
    "lat": 37.1597,
    "lon": 127.2576,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/21/3559721_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-09",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/20/3559720_image2_1.jpg",
+   "tel": "1577-1122",
+   "modified": "2026-12-11",
    "setting": "outdoor",
    "tags": [
     "foliage",
@@ -11598,8 +11563,8 @@
    "hours": "상시 개방",
    "babyCarriage": null,
    "homepage": "https://ggtour.or.kr",
-   "tip": "석포숲공원은 자연 속에서 휴식과 여가를 즐길 수 있는 생태공원이다. 산속에 위치한 공원이기 때문에 조금은 등산하는 듯한 느낌으로 걸어 올라가야 한다. 정산에 오르기 위해서는 2가지 코스가 있는데, …",
-   "detailFetched": "2026-11-11"
+   "tip": "석포숲공원은 자연 속에서 휴식과 여가를 즐길 수 있는 생태공원이다. 산속에 위치한 공원이기 때문에 조금은 등산하는 듯한 느낌으로 걸어 올라가야 한다. 정상에 오르기 위해서는 2가지 코스가 있는데, …",
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "128599",
@@ -11946,9 +11911,9 @@
    "area": "경기도 안산시",
    "lat": 37.31508,
    "lon": 126.85958,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/92/3072592_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/11/4257011_image2_1.jpg",
+   "tel": "031-481-2574",
+   "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
     "bloom",
@@ -11964,8 +11929,8 @@
     "adult": 0,
     "child": 0
    },
-   "parking": null,
-   "parkingText": null,
+   "parking": 0,
+   "parkingText": "무료",
    "closedDays": [
     1
    ],
@@ -11973,13 +11938,13 @@
     "01-01"
    ],
    "months": null,
-   "restText": "매주 월요일 / 1월 1일 / 설·추석 연휴",
+   "restText": "매주 월요일(공휴일인 경우 운영, 다음날 휴관) / 1월 1일 / 설·추석 연휴",
    "seasonText": null,
    "hours": "09:00~18:00",
    "babyCarriage": "없음",
    "homepage": "https://www.ansan.go.kr/seongho",
    "tip": "성호박물관은 안산이 낳은 위대한 실학자 성호 이익 선생의 생애를 기리고, 그 학문적 업적을 계승 발전시키고자 안산시가 건립한 박물관이다. 이곳에는 성호 이익 선생이 생전에 남긴 친필과 저서 등 성호…",
-   "detailFetched": "2026-11-12"
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "130680",
@@ -12337,7 +12302,7 @@
    "lat": 37.58067,
    "lon": 127.31422,
    "image": "https://tong.visitkorea.or.kr/cms/resource/45/3013945_image2_1.JPG",
-   "tel": "031-576-4816",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "outdoor",
    "tags": [
@@ -12917,7 +12882,7 @@
    "lat": 37.18301,
    "lon": 127.30814,
    "image": "https://tong.visitkorea.or.kr/cms/resource/99/2729099_image2_1.jpg",
-   "tel": "031-339-1599",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "outdoor",
    "tags": [
@@ -14014,7 +13979,7 @@
    "lat": 37.32296,
    "lon": 126.81722,
    "image": "https://tong.visitkorea.or.kr/cms/resource/21/4255521_image2_1.jpg",
-   "tel": "031-369-1694",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "indoor",
    "tags": [
@@ -14324,8 +14289,8 @@
    "lat": 37.41914,
    "lon": 126.93598,
    "image": "https://tong.visitkorea.or.kr/cms/resource/04/4039604_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-03-23",
+   "tel": "031-473-0071",
+   "modified": "2026-12-11",
    "setting": "outdoor",
    "tags": [
     "bloom",
@@ -14348,13 +14313,13 @@
     "01-01"
    ],
    "months": null,
-   "restText": "매주 월요일 / 1월 1일 / 설날 / 추석 당일 및 연휴",
+   "restText": "매주 월요일 / 1월 1일 / 설·추석 연휴",
    "seasonText": null,
    "hours": "09:00~18:00",
    "babyCarriage": null,
    "homepage": "https://arbor.snu.ac.kr/",
-   "tip": "1967년 서울대학교 농업생명과학대학이 조성한 우리나라 최초의 연구 수목원이다. 오랜 세월 교육·연구 목적으로 운영되다 2023년 11월부터 일부 구역을 일반 시민에게 개방했다. 개방 면적은 약 2…",
-   "detailFetched": "2026-10-09"
+   "tip": "안양수목원은 1967년 서울대학교 농업생명과학대학이 조성한 연구 수목원이다. 오랜 세월 교육·연구 목적으로 운영되다 2023년 11월부터 일부 구역을 일반 시민에게 개방했다. 개방 면적은 약 20만…",
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "2999378",
@@ -16146,8 +16111,8 @@
    "lat": 37.5299,
    "lon": 126.79615,
    "image": "https://tong.visitkorea.or.kr/cms/resource/58/3508058_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "032-625-4853",
+   "modified": "2026-12-11",
    "setting": "outdoor",
    "tags": [
     "nature"
@@ -16169,8 +16134,8 @@
    "hours": "상시 개방",
    "babyCarriage": null,
    "homepage": null,
-   "tip": "오정공원은 부천시 오정구청사 뒤편 49,400㎡ 부지에 조성된 복합문화체육공원이다. 정규 규격의 인조잔디 축구장을 중심으로 산책로, 실개천, 분수대, 야외무대 등이 함께 조성되어 있다. 자전거문화센…",
-   "detailFetched": "2026-11-12"
+   "tip": "오정대공원은 부천시 오정구청사 뒤편 49,400㎡ 부지에 조성된 복합문화체육공원이다. 정규 규격의 인조잔디 축구장을 중심으로 산책로, 실개천, 분수대, 야외무대 등이 함께 조성되어 있다. 자전거문화…",
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "2747797",
@@ -16296,8 +16261,8 @@
    "lat": 37.13063,
    "lon": 127.51316,
    "image": "https://tong.visitkorea.or.kr/cms/resource/55/3064955_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-10-12",
+   "tel": "0507-1320-3367",
+   "modified": "2026-12-11",
    "setting": "outdoor",
    "tags": [
     "feeding",
@@ -16318,13 +16283,13 @@
    "closedDays": [],
    "closedDates": [],
    "months": null,
-   "restText": "※ 방문 전 전화 문의 요망",
+   "restText": "일정별로 상이함※ 방문 전 전화 문의 요망",
    "seasonText": null,
    "hours": "10:00~22:00",
    "babyCarriage": null,
    "homepage": "http://www.wowdairy.com",
    "tip": "성호호수 연꽃단지 부근에 위치한 와우목장은 낙농체험과 카페를 이용할 수 있는 체험 목장이다. 1972년부터 친환경 순환 낙농으로 경기도 친환경 우수 목장상을 수상하고, 친환경 농산물 인증-무항생제 …",
-   "detailFetched": "2026-10-13"
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "130876",
@@ -16413,8 +16378,8 @@
    "lat": 37.41931,
    "lon": 126.82541,
    "image": "https://tong.visitkorea.or.kr/cms/resource/61/3578561_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-03-09",
+   "tel": "031-313-9090",
+   "modified": "2026-12-11",
    "setting": "outdoor",
    "tags": [
     "craft",
@@ -16441,7 +16406,7 @@
    "babyCarriage": null,
    "homepage": "http://www.yongdo.co.kr",
    "tip": "용도수목원은 자연의 순수함과 아름다움을 아이들과 함께 호흡할 수 있는 체험학습장이다. 문화, 예술, 자연향기를 느낄 수 있도록 아이들의 눈높이로 꾸며진 현장체험활동에 적합한 공간이다. 100여 종의…",
-   "detailFetched": "2026-10-09"
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "3400843",
@@ -16816,7 +16781,7 @@
    "lat": 37.24944,
    "lon": 127.12876,
    "image": "https://tong.visitkorea.or.kr/cms/resource/15/3012515_image2_1.jpg",
-   "tel": "031-287-3245",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "indoor",
    "tags": [
@@ -17803,8 +17768,8 @@
    "lat": 37.47149,
    "lon": 127.2714,
    "image": "https://tong.visitkorea.or.kr/cms/resource/95/3507395_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "031-798-3119",
+   "modified": "2026-12-11",
    "setting": "outdoor",
    "tags": [
     "craft",
@@ -17819,7 +17784,7 @@
    ],
    "price": null,
    "parking": null,
-   "parkingText": "가능※ 12월~3월 정문 주차장 이용 불가",
+   "parkingText": "가능※ 동절기(12월~3월)는 정문 주차장 이용 불가",
    "closedDays": [],
    "closedDates": [],
    "months": null,
@@ -17828,8 +17793,8 @@
    "hours": "10:00~17:00",
    "babyCarriage": null,
    "homepage": "https://blog.naver.com/yulbomfarm",
-   "tip": "율봄농업예술원(율봄식물원)은 농촌예술테마농원이다. 농업을 재배, 생산뿐만이 아닌 시각적 관점으로 아름답게 가꾸고 작품화시켜 볼거리와 쉼터를 제공하는 농업 관광 서비스 공간이다. 창정 자연 속에서의 …",
-   "detailFetched": "2026-11-12"
+   "tip": "율봄식물원은 농촌예술테마농원이다. 농업을 재배, 생산뿐만이 아닌 시각적 관점으로 아름답게 가꾸고 작품화시켜 볼거리와 쉼터를 제공하는 농업관광공간이다. 청정 자연 속에서의 편안한 휴식과 함께 정직하게…",
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "2759917",
@@ -17951,8 +17916,8 @@
    "lat": 37.79499,
    "lon": 126.45629,
    "image": "https://tong.visitkorea.or.kr/cms/resource/07/3407407_image2_1.png",
-   "tel": null,
-   "modified": "2026-04-06",
+   "tel": "032-934-8872",
+   "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
     "animals",
@@ -17979,8 +17944,8 @@
    "hours": "10:00~18:00",
    "babyCarriage": null,
    "homepage": "https://cafe.naver.com/eunammuseum",
-   "tip": "은암자연과학박물관은 1997년 6월 마포구 구수동에 개관하였다. 국내 최초의 사설 자연과학박물관으로 이종욱 관장이 수집한 50여만 점의 소장품 중 동물 화석과 표본, 광석, 희귀 조류 및 곤충, 민…",
-   "detailFetched": "2026-10-09"
+   "tip": "은암자연과학박물관은 1997년 6월 마포구 구수동에 개관하였다. 사설 자연과학박물관으로, 소장품 50만여 점 중 동물 화석과 표본, 광석, 희귀 조류 및 곤충, 민속품 등 2만 3,000여 점이 전…",
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "2764323",
@@ -18070,8 +18035,8 @@
    "lat": 37.31087,
    "lon": 126.95026,
    "image": "https://tong.visitkorea.or.kr/cms/resource/92/4077192_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "031-8086-7490",
+   "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
     "craft",
@@ -18104,7 +18069,7 @@
    "babyCarriage": null,
    "homepage": "http://www.uiwang.go.kr/culture",
    "tip": "의왕조류생태과학관은 왕송호수에 서식하는 다양한 종류의 새와 생태환경을 관찰할 수 있는 수도권 최초의 담수호 테마과학관이다. 생생하고 알찬 콘텐츠로 가득 차 있는 교육과 체험학습의 장으로 어린이를 동…",
-   "detailFetched": "2026-11-12"
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "2463812",
@@ -20515,8 +20480,8 @@
    "lat": 37.4333,
    "lon": 126.78646,
    "image": "https://tong.visitkorea.or.kr/cms/resource/90/4100390_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "031-435-1009",
+   "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
     "craft",
@@ -20549,7 +20514,7 @@
    "babyCarriage": null,
    "homepage": "http://www.cjmuseum.net",
    "tip": "창조자연사박물관은 1종 전문 자연사박물관으로 기독교 관점의 창조론 중심으로 설명해 주는 박물관이다. 20여 종의 움직이는 공룡과 골격 공룡, 초대형 해백합 화석을 비롯하여 화석 180여 점, 광물 …",
-   "detailFetched": "2026-11-12"
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "631317",
@@ -21241,8 +21206,8 @@
    "lat": 37.7086,
    "lon": 126.68722,
    "image": "https://tong.visitkorea.or.kr/cms/resource/75/3540675_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "031-955-7955",
+   "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
     "craft",
@@ -21253,22 +21218,19 @@
     "kid",
     "school"
    ],
-   "price": {
-    "adult": 4000,
-    "child": 4000
-   },
+   "price": null,
    "parking": 0,
    "parkingText": "무료",
    "closedDays": [],
    "closedDates": [],
    "months": null,
-   "restText": "설·추석 당일",
+   "restText": null,
    "seasonText": null,
    "hours": "09:00~18:00",
    "babyCarriage": null,
    "homepage": "http://www.letterpressmuseum.co.kr",
    "tip": "파주 출판도시 2단지, 파주 프리미엄 아울렛 옆에 출판도시 활판인쇄박물관 본관이 있으며, 출판도시 1단지 아시아정보문화센터 건물 2층에 활판인쇄박물관 체험학교가 있다. 활판인쇄박물관은 사람들이 책으…",
-   "detailFetched": "2026-11-12"
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "4181939",
@@ -21355,8 +21317,8 @@
    "lat": 37.61877,
    "lon": 126.7383,
    "image": "https://tong.visitkorea.or.kr/cms/resource/42/3084342_image2_1.JPG",
-   "tel": null,
-   "modified": "2026-04-14",
+   "tel": "0507-1368-4675",
+   "modified": "2026-12-11",
    "setting": "outdoor",
    "tags": [
     "craft",
@@ -21373,17 +21335,21 @@
    "parking": null,
    "parkingText": "가능",
    "closedDays": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5
    ],
    "closedDates": [],
    "months": null,
-   "restText": "매주 월요일~금요",
+   "restText": "매주 월요일~금요일",
    "seasonText": null,
    "hours": "10:00~17:30",
    "babyCarriage": null,
    "homepage": "https://www.instagram.com/duran_647",
    "tip": "치유농장 뒤란은 밭에서 나는 식물을 심고, 따고, 가꾸는 일을 체험하며 자연을 가까이에서 느끼며 흙 놀이, 모래 놀이 등 자연에서 할 수 있는 놀이를 통해 생명의 소중함을 체험하는 치유 농장이다. …",
-   "detailFetched": "2026-10-09"
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "3466257",
@@ -22055,7 +22021,7 @@
    "lat": 37.1933,
    "lon": 126.64523,
    "image": "https://tong.visitkorea.or.kr/cms/resource/18/3530818_image2_1.jpg",
-   "tel": "0507-1322-3745",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "outdoor",
    "tags": [
@@ -22091,7 +22057,7 @@
    "lat": 37.4478,
    "lon": 127.1184,
    "image": "https://tong.visitkorea.or.kr/cms/resource/71/3541771_image2_1.jpg",
-   "tel": "성남시청 환경정책과 031-729-3153",
+   "tel": null,
    "modified": "2026-12-10",
    "setting": "outdoor",
    "tags": [
@@ -22128,8 +22094,8 @@
    "lat": 37.47898,
    "lon": 127.10295,
    "image": "https://tong.visitkorea.or.kr/cms/resource/55/3511055_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-11",
+   "tel": "02-445-8486",
+   "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
     "museum"
@@ -22158,7 +22124,7 @@
    "babyCarriage": null,
    "homepage": null,
    "tip": "탄허기념불교박물관은 유·불·선 삼교의 사상을 회통했던 대종사의 학덕을 기리고자 유품·도서·역서 등을 전시하고 있다. 대종사는 한나라를 짊어질 큰 인재를 양성하시겠다는 신념을 가지고 불조(佛祖)의 법…",
-   "detailFetched": "2026-11-12"
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "3081654",
@@ -22852,8 +22818,8 @@
    "lat": 37.92475,
    "lon": 127.2434,
    "image": "https://tong.visitkorea.or.kr/cms/resource/49/3502149_image2_1.jpg",
-   "tel": null,
-   "modified": "2026-11-24",
+   "tel": "031-535-5020",
+   "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
     "craft",
@@ -22879,7 +22845,7 @@
    "babyCarriage": null,
    "homepage": "http://artvalley.pocheon.go.kr/star",
    "tip": "포천아트밸리 천문과학관은 포천문화관광재단에서 운영하는 과학문화시설로 천문 및 과학의 대중화와 교육 활성화를 목적으로 설립되었다. 전시·교육·관측·체험 기능을 통합한 복합형 과학관으로서 지역 사회의 …",
-   "detailFetched": "2026-11-25"
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "1553067",
@@ -25071,8 +25037,8 @@
    "lat": 37.47185,
    "lon": 126.62204,
    "image": null,
-   "tel": null,
-   "modified": "2026-11-03",
+   "tel": "032-868-5898",
+   "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
     "bloom",
@@ -25099,8 +25065,8 @@
    "hours": "10:00~17:00",
    "babyCarriage": "불가",
    "homepage": null,
-   "tip": "혜명단청박물관은 단청을 전문으로 하는 우리나라 최초이자 유일의 박물관으로 2009년에 개관하였다. 이 박물관에는 인천광역시 무형유산 단청장 보유자인 정성길 관장이 평생 모은 전통 유물과 우리나라 전…",
-   "detailFetched": "2026-11-04"
+   "tip": "혜명단청박물관은 전통 단청을 주제로 2009년에 문을 연 박물관이다. 이 박물관에는 인천광역시 무형유산 단청장 보유자인 정성길 관장이 평생 모은 전통 유물과 우리나라 전통 목조 건축물의 미학 요소 …",
+   "detailFetched": "2026-12-12"
   },
   {
    "id": "129799",
