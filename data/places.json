@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12 18:20",
+ "updatedAt": "2026-12-13 16:26",
  "isSample": false,
  "source": "한국관광공사 TourAPI",
  "items": [
@@ -814,7 +814,7 @@
    "lat": 37.41817,
    "lon": 126.65759,
    "image": "https://tong.visitkorea.or.kr/cms/resource/92/4099992_image2_1.jpg",
-   "tel": "032-833-4747",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
@@ -1124,7 +1124,7 @@
    "lat": 37.60736,
    "lon": 126.51839,
    "image": "https://tong.visitkorea.or.kr/cms/resource/06/3000906_image2_1.jpg",
-   "tel": "0507-1386-2307",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "outdoor",
    "tags": [
@@ -1473,7 +1473,7 @@
    "lat": 37.17844,
    "lon": 127.06273,
    "image": "https://tong.visitkorea.or.kr/cms/resource/61/3002961_image2_1.jpg",
-   "tel": "031-288-1004",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
@@ -1757,7 +1757,7 @@
    "lat": 37.28974,
    "lon": 126.58116,
    "image": "https://tong.visitkorea.or.kr/cms/resource/17/3081417_image2_1.JPG",
-   "tel": "0507-1467-5019",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
@@ -2272,7 +2272,7 @@
    "lat": 37.62942,
    "lon": 126.83091,
    "image": "https://tong.visitkorea.or.kr/cms/resource/41/4070841_image2_1.jpg",
-   "tel": "031-839-0300",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
@@ -3627,7 +3627,7 @@
    "lat": 37.78667,
    "lon": 126.69392,
    "image": "https://tong.visitkorea.or.kr/cms/resource/45/3505445_image2_1.jpg",
-   "tel": "031-580-5800",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
@@ -11539,7 +11539,7 @@
    "lat": 37.1597,
    "lon": 127.2576,
    "image": "https://tong.visitkorea.or.kr/cms/resource/20/3559720_image2_1.jpg",
-   "tel": "1577-1122",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "outdoor",
    "tags": [
@@ -11912,7 +11912,7 @@
    "lat": 37.31508,
    "lon": 126.85958,
    "image": "https://tong.visitkorea.or.kr/cms/resource/11/4257011_image2_1.jpg",
-   "tel": "031-481-2574",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
@@ -14289,7 +14289,7 @@
    "lat": 37.41914,
    "lon": 126.93598,
    "image": "https://tong.visitkorea.or.kr/cms/resource/04/4039604_image2_1.jpg",
-   "tel": "031-473-0071",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "outdoor",
    "tags": [
@@ -16111,7 +16111,7 @@
    "lat": 37.5299,
    "lon": 126.79615,
    "image": "https://tong.visitkorea.or.kr/cms/resource/58/3508058_image2_1.jpg",
-   "tel": "032-625-4853",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "outdoor",
    "tags": [
@@ -16261,7 +16261,7 @@
    "lat": 37.13063,
    "lon": 127.51316,
    "image": "https://tong.visitkorea.or.kr/cms/resource/55/3064955_image2_1.jpg",
-   "tel": "0507-1320-3367",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "outdoor",
    "tags": [
@@ -16378,7 +16378,7 @@
    "lat": 37.41931,
    "lon": 126.82541,
    "image": "https://tong.visitkorea.or.kr/cms/resource/61/3578561_image2_1.jpg",
-   "tel": "031-313-9090",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "outdoor",
    "tags": [
@@ -17768,7 +17768,7 @@
    "lat": 37.47149,
    "lon": 127.2714,
    "image": "https://tong.visitkorea.or.kr/cms/resource/95/3507395_image2_1.jpg",
-   "tel": "031-798-3119",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "outdoor",
    "tags": [
@@ -17916,7 +17916,7 @@
    "lat": 37.79499,
    "lon": 126.45629,
    "image": "https://tong.visitkorea.or.kr/cms/resource/07/3407407_image2_1.png",
-   "tel": "032-934-8872",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
@@ -18035,7 +18035,7 @@
    "lat": 37.31087,
    "lon": 126.95026,
    "image": "https://tong.visitkorea.or.kr/cms/resource/92/4077192_image2_1.jpg",
-   "tel": "031-8086-7490",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
@@ -20480,7 +20480,7 @@
    "lat": 37.4333,
    "lon": 126.78646,
    "image": "https://tong.visitkorea.or.kr/cms/resource/90/4100390_image2_1.jpg",
-   "tel": "031-435-1009",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
@@ -21206,7 +21206,7 @@
    "lat": 37.7086,
    "lon": 126.68722,
    "image": "https://tong.visitkorea.or.kr/cms/resource/75/3540675_image2_1.jpg",
-   "tel": "031-955-7955",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
@@ -21231,45 +21231,6 @@
    "homepage": "http://www.letterpressmuseum.co.kr",
    "tip": "파주 출판도시 2단지, 파주 프리미엄 아울렛 옆에 출판도시 활판인쇄박물관 본관이 있으며, 출판도시 1단지 아시아정보문화센터 건물 2층에 활판인쇄박물관 체험학교가 있다. 활판인쇄박물관은 사람들이 책으…",
    "detailFetched": "2026-12-12"
-  },
-  {
-   "id": "4181939",
-   "contentTypeId": "15",
-   "name": "춤춤5：Together",
-   "area": "서울특별시 중구",
-   "lat": 37.55954,
-   "lon": 126.99474,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/40/4181940_image2_1.jpg",
-   "tel": "02-6406-6009",
-   "modified": "2026-12-01",
-   "period": {
-    "start": "2026-12-11",
-    "end": "2026-12-12"
-   },
-   "setting": "outdoor",
-   "tags": [],
-   "emoji": "📍",
-   "ages": [
-    "baby",
-    "kid",
-    "school"
-   ],
-   "price": {
-    "adult": 50000,
-    "child": 50000
-   },
-   "parking": null,
-   "parkingText": null,
-   "closedDays": [],
-   "closedDates": [],
-   "months": null,
-   "restText": null,
-   "seasonText": null,
-   "hours": "- 12/11 19:30- 12/12 17:00",
-   "babyCarriage": null,
-   "homepage": null,
-   "tip": "“3代 앙상블, 「층위의 미학」과 「삼대풍류」로 시대를 잇다.” 서진주 선무용단 정기공연 〈춤춤5: Together〉가 2026년 12월 11일(금)부터 12월 12일(토)까지 서울남산국악당 크라운…",
-   "detailFetched": "2026-12-03"
   },
   {
    "id": "130707",
@@ -21317,7 +21278,7 @@
    "lat": 37.61877,
    "lon": 126.7383,
    "image": "https://tong.visitkorea.or.kr/cms/resource/42/3084342_image2_1.JPG",
-   "tel": "0507-1368-4675",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "outdoor",
    "tags": [
@@ -22094,7 +22055,7 @@
    "lat": 37.47898,
    "lon": 127.10295,
    "image": "https://tong.visitkorea.or.kr/cms/resource/55/3511055_image2_1.jpg",
-   "tel": "02-445-8486",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
@@ -22818,7 +22779,7 @@
    "lat": 37.92475,
    "lon": 127.2434,
    "image": "https://tong.visitkorea.or.kr/cms/resource/49/3502149_image2_1.jpg",
-   "tel": "031-535-5020",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
@@ -25037,7 +24998,7 @@
    "lat": 37.47185,
    "lon": 126.62204,
    "image": null,
-   "tel": "032-868-5898",
+   "tel": null,
    "modified": "2026-12-11",
    "setting": "indoor",
    "tags": [
